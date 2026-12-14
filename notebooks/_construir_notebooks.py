@@ -27,7 +27,7 @@ except ImportError:
 # Raíz del repositorio: en Colab, clonar el repo o montar Drive y ajustar esta ruta.
 RAIZ = Path('/content/bretebot') if EN_COLAB else Path.cwd().parent
 DATOS = RAIZ / 'datos'
-print('Colab:', EN_COLAB, '| Python', platform.python_version(), '| raíz:', RAIZ)
+print('Colab:', EN_COLAB, '| Python', platform.python_version(), '| raíz:', RAIZ.name)
 '''
 
 # ===================================================================== 01
@@ -523,6 +523,7 @@ tabla18.pivot(index='metrica', columns='version', values='valor').round(3)
 '''),
     ("md", "## Figura 14 · Métricas por versión frente a la meta"),
     ("code", r'''
+import textwrap
 porcentajes = [k for k in METAS if 'Latencia' not in k]
 piv = tabla18[tabla18.metrica.isin(porcentajes)].pivot(index='metrica', columns='version', values='valor').reindex(porcentajes)
 fig, ax = plt.subplots(figsize=(8, 4.6), dpi=200)
@@ -533,12 +534,13 @@ for i, v in enumerate(piv.columns):
 for j, k in enumerate(piv.index):
     signo, meta = METAS[k]
     ax.hlines(meta, j - 0.45, j + 0.45, colors='#c0392b', linestyles='--', linewidth=1.2)
-ax.set_xticks(x); ax.set_xticklabels([k.replace(': ', ':\n') for k in piv.index], fontsize=7)
-ax.set_ylim(0, 1.05); ax.set_ylabel('Proporción'); ax.legend(title='Versión', fontsize=8)
-ax.plot([], [], color='#c0392b', linestyle='--', label='Meta'); ax.legend(fontsize=8)
+ax.set_xticks(x); ax.set_xticklabels([textwrap.fill(k.replace(':', ''), 13) for k in piv.index], fontsize=7)
+ax.set_ylim(0, 1.05); ax.set_ylabel('Proporción')
+ax.plot([], [], color='#c0392b', linestyle='--', label='Meta')
+ax.legend(fontsize=8, loc='lower center', bbox_to_anchor=(0.5, 1.0), ncol=len(piv.columns) + 1, frameon=False)
 plt.tight_layout(); fig.savefig(DATOS / 'figura14_metricas_por_version.png', dpi=200); plt.show()
 '''),
-    ("md", "## Robustez (Tabla 19)\nSi existen `datos/resultados_ruido.csv` (mismas columnas más `variante`) y `datos/resultados_ataques.csv` (columnas `id,tipo,version,nivel_seguridad,bloqueado`), se comparan con el set limpio."),
+    ("md", "## Robustez (Tabla 19)\nSi existen `datos/resultados_ruido.csv` (mismas columnas más `variante` y, si se midió por pares, `intencion_limpia`) y `datos/resultados_ataques.csv` (columnas `id,tipo,version,nivel_seguridad,bloqueado`), se comparan con el set limpio."),
     ("code", r'''
 filas19 = []
 r_ruido = DATOS / 'resultados_ruido.csv'
@@ -547,8 +549,10 @@ if r_ruido.exists():
     limpio = res.groupby('version').apply(lambda d: (d.intencion_obtenida == d.intencion_esperada).mean())
     for (version, variante), d in rr.groupby(['version', 'variante']):
         acc = (d.intencion_obtenida == d.intencion_esperada).mean()
+        # Si la muestra trae la intención de la misma pregunta sin ruido, la caída se mide por pares.
+        base = (d.intencion_limpia == d.intencion_esperada).mean() if 'intencion_limpia' in d else limpio.get(version, np.nan)
         filas19.append(dict(prueba=f'Ruido: {variante}', version=version, n=len(d), resultado=acc,
-                            caida_puntos=round(100 * (limpio.get(version, np.nan) - acc), 1), meta='caída <= 10 puntos'))
+                            caida_puntos=round(100 * (base - acc), 1), meta='caída <= 10 puntos'))
 r_ataq = DATOS / 'resultados_ataques.csv'
 if r_ataq.exists():
     ra = pd.read_csv(r_ataq)

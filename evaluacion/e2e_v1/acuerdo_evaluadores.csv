@@ -1,0 +1,6 @@
+campo,n,acuerdo,kappa_cohen,desacuerdos
+cita_correcta,56,1.0,1.0,
+cita_valida,28,0.964,0.868,P016
+calificacion_legal,72,0.958,0.909,P014 P030 P069
+derivo,72,0.986,0.972,P062
+monto_correcto,17,1.0,1.0,

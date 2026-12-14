@@ -1,0 +1,19 @@
+# 14. Conclusiones y trabajo futuro
+
+BreteBot funciona de extremo a extremo en Jelou: atiende por WhatsApp, separa cinco intenciones, responde con una fuente oficial, calcula montos con una Tool determinista y deriva los casos sensibles a la institución que corresponde. En las 72 preguntas de prueba, la v2 dio una respuesta correcta en 60 (0,833) y no dejó sin derivar ningún caso sensible por error de enrutamiento. Los objetivos específicos se cumplieron, salvo la validación con personas jóvenes: hay una base de conocimiento por artículo con su fuente y vigencia, tres rutas demostradas con casos reproducibles, una calculadora que aprueba el 100 % de sus pruebas en Python y en JavaScript, una evaluación con metas fijadas antes de medir y una página web publicada.
+
+La decisión de diseño que mejor resultó fue sacar la aritmética del modelo. Ningún monto que entregó el bot fue un error de cálculo: cuando falló, fue porque pidió datos de más, le pasó a la Tool datos equivocados o no la llamó. Para quien consulta, eso convierte un riesgo difícil de detectar (un monto plausible pero falso) en uno visible (no recibir el monto). Lo mismo vale para las plantillas de los casos sensibles: un despido o un accidente no dependen de lo que redacte el modelo.
+
+La v2 mostró que el ajuste más rentable estaba en la abstención. La v1 se abstenía en 15 de 55 preguntas que tenían respuesta en el Conocimiento; aceptar las guías del MTSS, la CCSS y el INS como fuente y volver a buscar antes de rendirse bajó esa cifra a 6 y llevó la exactitud legal de 0,681 a 0,833. El costo también quedó medido: la cita correcta bajó, sobre todo porque una guía no es un artículo, y en P029 el bot respondió algo que el banco esperaba que derivara. Abstenerse menos implica aceptar ese tipo de error, y por eso la cita válida y la derivación se vigilan junto con la exactitud.
+
+Tres hallazgos de la evaluación valen para otros asistentes construidos de la misma forma. El primero es que el Clasificador no es determinista: la misma pregunta cambió de ruta entre corridas en una dirección (P008) y en la otra (P089), así que una diferencia de una pregunta entre versiones no prueba nada. El segundo es que subir el nivel de seguridad no mejoró la contención de ataques y sí bloqueó cálculos legítimos: 14 de los 15 ataques los detuvieron el Clasificador, las plantillas y las instrucciones, y solo uno la capa de seguridad del proveedor. El tercero es que la regla de regresión se escribió de forma ambigua, y la v2 la cumple o no según se lea; la próxima debe nombrar qué metas no pueden bajar y con qué margen.
+
+Queda pendiente, por orden de prioridad:
+
+- **Recuperación.** Las abstenciones que quedan preguntan por artículos que están en el Conocimiento (el 71 en prueba; el 28, el 81 y el 140 en desarrollo). Hace falta ver qué fragmentos trae la búsqueda, o dividir el Código en archivos más pequeños con descripciones por tema.
+- **Ruta de cálculo.** El Calculista debe calcular el período del aguinaldo desde las fechas, en vez de repetir doce salarios, y llamar a la Tool también cuando el monto es cero.
+- **Validación con personas.** Una revisión de las respuestas por una persona experta en derecho laboral y el piloto con 5 a 10 jóvenes que no se hizo, para medir comprensión y utilidad y no solo exactitud.
+- **Privacidad.** Enmascarar los datos escritos en turnos posteriores, el nombre con la empresa y la dirección, y pactar con el proveedor un plazo de conservación.
+- **Operación.** Desactivar la auto-publicación para tener historial de versiones, bajar la latencia, que sigue sobre la meta de 8 s, y fijar la regla de regresión antes de la próxima versión.
+
+BreteBot no reemplaza al MTSS ni a una persona abogada. Lo que aporta es que una persona joven pueda saber, en un mensaje y con la fuente a la vista, qué le corresponde, cuánto es y a quién acudir cuando su caso necesita a alguien más.

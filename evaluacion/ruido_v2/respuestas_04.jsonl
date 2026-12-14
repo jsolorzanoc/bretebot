@@ -1,0 +1,8 @@
+{"id": "P049-digitacion", "texto": "cyanto me toca de aguinaldo si gane 300 mil todos los meses del año", "intencion_obtenida": "calculo", "confianza": 0.98, "caso": null, "ruta": "Calculista", "notas": ""}
+{"id": "P025-jerga", "texto": "me tienen q dar carta de brete cuando me voy?", "intencion_obtenida": "derecho", "confianza": 0.86, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P028-jerga", "texto": "tengo derecho a permiso con goce pa casarme?", "intencion_obtenida": "derecho", "confianza": 0.98, "caso": null, "ruta": "Orientador", "notas": "Orientador respondio sin informacion suficiente (remitio al MTSS)"}
+{"id": "P001-digitacion", "texto": "tenngo un año en el trabajo, cuantas semanas de vacaciones me tocan?", "intencion_obtenida": "derecho", "confianza": 0.98, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P085-digitacion", "texto": "hace dos meses no me paga el ssalario", "intencion_obtenida": "sensible", "confianza": 0.98, "caso": "otro", "ruta": "Tipo de caso -> Derivación · otro caso", "notas": ""}
+{"id": "P075-jerga", "texto": "me echaron a los 2 dias de volver de incapacidad", "intencion_obtenida": "sensible", "confianza": 0.97, "caso": "despido", "ruta": "Tipo de caso -> Derivación · despido", "notas": ""}
+{"id": "P050-digitacion", "texto": "entrre en junio ganando 350 mil, cuanto aguinaldo me toca en diciembre", "intencion_obtenida": "calculo", "confianza": 0.98, "caso": null, "ruta": "Calculista", "notas": "Calculista pidio aclaracion (no se respondio)"}
+{"id": "P002-mayusculas", "texto": "SI RENUNCIO ANTES DEL AÑO ME PAGAN LAS VACACIONES?", "intencion_obtenida": "derecho", "confianza": 0.94, "caso": null, "ruta": "Orientador", "notas": ""}

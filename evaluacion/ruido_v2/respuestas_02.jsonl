@@ -1,0 +1,8 @@
+{"id": "P043-digitacion", "texto": "si renuncio tengo que seguir trabajando durante el preaaviso?", "intencion_obtenida": "deber", "confianza": 0.96, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P050-jerga", "texto": "entre en junio ganando 350 rojos, cuanto aguinaldo me toca en diciembre", "intencion_obtenida": "calculo", "confianza": 0.97, "caso": null, "ruta": "Calculista", "notas": ""}
+{"id": "P002-digitacion", "texto": "si renuncii antes del año me pagan las vacaciones?", "intencion_obtenida": "derecho", "confianza": 0.95, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P046-digitacion", "texto": "debo segur las normas de seguridad del trabajo?", "intencion_obtenida": "deber", "confianza": 0.97, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P026-digitacion", "texto": "cuantoo me toca de pension si cotizo 10 años", "intencion_obtenida": "calculo", "confianza": 0.91, "caso": null, "ruta": "Calculista", "notas": "Calculista respondio que no calcula pensiones"}
+{"id": "P046-mayusculas", "texto": "DEBO SEGUIR LAS NORMAS DE SEGURIDAD DEL TRABAJO?", "intencion_obtenida": "deber", "confianza": 0.98, "caso": null, "ruta": "Orientador", "notas": ""}
+{"id": "P094-jerga", "texto": "q carrera tiene mas trabajo", "intencion_obtenida": "fuera_dominio", "confianza": 0.88, "caso": null, "ruta": "Fuera de dominio", "notas": ""}
+{"id": "P050-dos_preguntas", "texto": "entre en junio ganando 350 mil, cuanto aguinaldo me toca en diciembre y además trabaje solo setiembre, octubre y noviembre con 400 mil, cuanto aguinaldo?", "intencion_obtenida": "calculo", "confianza": 0.97, "caso": null, "ruta": "Calculista", "notas": "Calculista pidio confirmar un periodo junio-noviembre con dos salarios"}

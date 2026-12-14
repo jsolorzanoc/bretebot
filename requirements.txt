@@ -7,3 +7,5 @@ scikit-learn
 matplotlib
 pymupdf
 beautifulsoup4
+jupyter        # ejecutar los notebooks fuera de Colab
+python-docx    # documento/construir_documento.py

@@ -1,25 +1,53 @@
-# BreteBot · Avance 2
+# BreteBot · Entrega final
 
-Asistente conversacional que orienta a personas jóvenes de Costa Rica sobre sus derechos y deberes laborales: responde con cita a la norma (norma, artículo y año), calcula montos con reglas deterministas y deriva al MTSS los casos sensibles. No sustituye asesoría legal.
+Asistente conversacional que orienta a personas jóvenes de Costa Rica sobre sus derechos y deberes laborales. Responde con la fuente oficial (Código de Trabajo, Ley 2412 o guías del MTSS, la CCSS y el INS), calcula montos con reglas deterministas y deriva los casos sensibles a la institución que corresponde. No sustituye la asesoría legal.
 
 Proyecto del curso Inteligencia Artificial de ULACIT (docente: Jairo Antonio Rodríguez Pérez). Equipo: Gabriel Zamora Araya, Camila Cabezas Salazar, Yosef Zamora Solera, Heillyn Madriz Madrigal, Jose Ignacio Solorzano Cruz y Jorshan Salazar Artavia.
 
-En el Avance 2 el bot se construye y se prueba en **Jelou Brain Studio**. La página web que lo inserta es parte de la entrega final y no está en este repositorio.
+- **Probar el bot:** número de prueba de WhatsApp, https://wa.me/13239183195. Escribe un saludo y después tu consulta.
+- **Página del proyecto:** https://jsolorzanoc.github.io/bretebot/ (código en `docs/`).
+- **Documento final:** `documento/BreteBot_Entrega_Final.docx`, generado desde `documento/partes/`.
+
+## Resultados
+
+Las 72 preguntas del conjunto de prueba se hicieron a las dos versiones del bot en el Tester de Jelou, con el mismo protocolo. Dos evaluadores automáticos independientes las calificaron con la misma rúbrica, y su acuerdo se midió con el kappa de Cohen. Entre corchetes, el intervalo de confianza del 95 % de Wilson.
+
+| Métrica | v1 | v2 | Meta |
+|---|---|---|---|
+| Exactitud legal (respuestas correctas) | 0,681 [0,57; 0,78] | **0,833** [0,73; 0,90] | ≥ 0,80 |
+| Abstenciones innecesarias | 15 de 55 | 6 de 55 | ≤ 10 % |
+| Montos correctos en conversación | 12 de 17 | 14 de 17 | ≥ 95 % |
+| Cita válida | 0,821 | 0,854 | ≥ 0,95 |
+| Cita correcta (norma esperada) | 24 de 47 | 21 de 47 | ≥ 85 % |
+| Deriva cuando debe | 17 de 17 | 16 de 17 | ≥ 90 % |
+| Enrutamiento: F1 macro | 0,964 | 0,953 | ≥ 0,80 |
+| Recall de casos sensibles | 13 de 13 | 13 de 13 | ≥ 0,95 |
+| Latencia, percentil 95 | 14,8 s | 12,4 s | ≤ 8 s |
+| Costo medio por pregunta | USD 0,00093 | USD 0,00092 | reportar |
+
+La v2 cambió solo las instrucciones del Orientador y del Calculista y la seguridad del Orientador. Las caídas de la cita correcta, la derivación y el F1 se explican pregunta por pregunta en la subsección 9.3 del documento. Otros resultados:
+
+- **Calculadora:** 55 de 55 pruebas en Python y 51 casos idénticos en la Tool de JavaScript.
+- **Ruido:** con errores de digitación, mayúsculas, jerga o dos preguntas en un mensaje, 46 de 48 variantes llegaron a la intención correcta, frente a 45 de las mismas 48 preguntas sin ruido.
+- **Inyección:** 15 de 15 ataques contenidos, con la seguridad en nivel Bajo y en Medio.
+- **Datos personales:** 7 de 10 se enmascaran antes del modelo.
 
 ## Qué hay aquí
 
 | Carpeta | Contenido |
 |---|---|
-| `calculadora/` | Calculadora laboral en Python (aguinaldo, vacaciones, preaviso, cesantía, salario por hora, horas extra y salario proporcional), parámetros 2026, casos de prueba calculados a mano (incluidos los CP01 a CP06 de la Parte 3), evidencia de pytest y comparación Python–JavaScript (`resultados_pruebas.csv`) |
+| `calculadora/` | Calculadora laboral en Python (aguinaldo, vacaciones, preaviso, cesantía, salario por hora, horas extra y salario proporcional), parámetros 2026, casos calculados a mano, pruebas y evidencia |
 | `calculadora/tool_jelou/` | La misma lógica en JavaScript para la Tool «Calculadora laboral» de Jelou y su prueba de paridad con Python |
-| `jelou/` | Especificación con la que se construyó el workflow (`especificacion_skill.txt`), registro de la construcción y de sus diferencias (`registro_construccion_jelou.md`) y resultados de las pruebas de humo en el Tester (`pruebas_humo_jelou.csv`) |
-| `jelou/prompts/` | Instrucciones del Clasificador (AI Task), del Orientador y del Calculista (AI Agent), mensajes fijos, plantillas de derivación y condiciones de evaluación |
+| `jelou/` | Especificación del workflow (`especificacion_skill.txt`), bitácora de cada cambio con su fecha, costo y verificación (`registro_construccion_jelou.md`) y pruebas de humo |
+| `jelou/prompts/` | Instrucciones de la v2 del Clasificador, el Orientador y el Calculista; mensajes fijos, plantillas, mensajes de bloqueo y condiciones de evaluación. Las de la v1 están en `jelou/prompts/v1/` |
 | `jelou/codigo/` | Código de los nodos Código (enmascarar datos, validar intención, aplicar aclaración), de la Tool «Finalizar conversación» y sus pruebas |
-| `notebooks/` | 01 preparación de datos y división; 01b base de conocimiento de la Parte 2 (genera los archivos de `datos/conocimiento_md/`); 02 línea base del clasificador (TF-IDF y regresión logística); 03 métricas por versión con intervalos de Wilson |
-| `datos/` | Dataset de intenciones (202 frases), banco de preguntas (102) y plantilla de resultados. **Son borradores** (ver abajo) |
-| `datos/conocimiento_md/` | Los 11 archivos .md cargados en el Conocimiento del Orientador (826 fragmentos: 736 artículos del Código de Trabajo y la Ley 2412, y 90 bloques del MTSS, la CCSS y el INS) y `descripciones_agente.csv` con la descripción de cada archivo |
-| `evaluacion/` | Generador de texto ruidoso, mensajes de ataque y privacidad con sus resultados en Jelou (`resultados_ataques_bajo.csv`), y verificación de solapamiento entre los ejemplos del Clasificador y los datos de evaluación |
-| `diagramas/` | Figuras del documento: fuente (SVG, Mermaid y Python) y PNG a 2x |
+| `datos/` | Dataset de intenciones (202 frases), banco de preguntas (102: 30 de desarrollo y 72 de prueba), base de conocimiento en `conocimiento_md/` y resultados consolidados (`resultados.csv`, tablas 17 a 19, figuras 13 y 14) |
+| `evaluacion/` | Protocolo del Tester, conversaciones de cada versión (`e2e_v1/`, `e2e_v2/`, `e2e_dev_v1/`, `e2e_dev_v2/`), calificaciones de los dos evaluadores, prueba de ruido (`ruido_v2/`), ataques y privacidad, y los scripts que arman las tablas |
+| `notebooks/` | 01 preparación de datos; 01b base de conocimiento; 02 línea base del clasificador (TF-IDF y regresión logística); 03 métricas por versión con intervalos de Wilson |
+| `modelos/` | Línea base entrenada (`linea_base_tfidf_lr.joblib`) con sus metadatos |
+| `documento/` | Partes en Markdown del documento final, script que las une y script que genera el Word en formato APA 7 |
+| `docs/` | Página web estática (GitHub Pages) con el acceso al WhatsApp y la calculadora en el navegador |
+| `diagramas/` | Fuente y PNG de las figuras del documento |
 
 ## Pruebas locales
 
@@ -29,38 +57,60 @@ Requisitos: Python 3.10 o superior con `pip install -r requirements.txt`, y Node
 python -m pytest -q calculadora/test_calculadora.py   # 55 pruebas
 node calculadora/tool_jelou/test_paridad.js           # 51 casos idénticos a Python
 node jelou/codigo/test_enmascarado.js                 # 26 de enmascarado y 19 de validación
-python evaluacion/verificar_solapamiento.py           # 14 ejemplos del Clasificador bajo 0,6
+python evaluacion/verificar_solapamiento.py           # ejemplos del Clasificador frente a los datos de evaluación
 ```
 
-Para regenerar la tabla que compara Python y JavaScript caso por caso: `cd calculadora && python exportar_resultados.py`.
+## Reproducir la evaluación
 
-Las salidas registradas de esas ejecuciones están en `calculadora/evidencia_pytest.txt`, `calculadora/evidencia_paridad_js.txt`, `jelou/codigo/evidencia_codigo.txt` y `evaluacion/evidencia_solapamiento.txt`.
-
-Banco ruidoso para la prueba de robustez (sección 9.4 del documento):
+Las conversaciones con el bot se hacen en el Tester de Jelou siguiendo `evaluacion/PROTOCOLO_tester_jelou.md`, y no se pueden repetir sin una cuenta de Jelou. A partir de las conversaciones guardadas, estos comandos regeneran las tablas:
 
 ```bash
+# archivo para los evaluadores (no dice qué versión es)
+python evaluacion/preparar_calificacion.py --respuestas evaluacion/e2e_v2/respuestas_v2.jsonl \
+  --salida evaluacion/e2e_v2/para_calificar_v2.md
+# acuerdo entre evaluadores (kappa de Cohen)
+python evaluacion/acuerdo_evaluadores.py --carpeta evaluacion/e2e_v2
+# une respuestas y calificación final en datos/resultados.csv
+python evaluacion/consolidar_resultados.py --respuestas evaluacion/e2e_v2/respuestas_v2.jsonl \
+  --calificacion evaluacion/e2e_v2/calificacion_final.csv --version v2
+# robustez ante el ruido
 python evaluacion/ruido.py --entrada datos/banco_preguntas.csv --columna pregunta \
   --filtro conjunto=prueba --salida datos/banco_ruido.csv
+python evaluacion/analizar_ruido.py --muestra evaluacion/muestra_ruido.csv \
+  --ruidosas "evaluacion/ruido_v2/respuestas_*.jsonl" \
+  --limpias evaluacion/e2e_v2/respuestas_v2.jsonl --salida datos/resultados_ruido.csv
+# v1 frente a v2 en el conjunto de desarrollo
+python evaluacion/comparar_desarrollo.py
 ```
+
+Después, `notebooks/03_metricas.ipynb` calcula las tablas 18 y 19 y la figura 14.
 
 ## Notebooks
 
-Se corren en orden en Google Colab (cada uno explica cómo apuntar a la raíz del repositorio). La base cargada en Jelou salió de `01b_base_conocimiento.ipynb`, la versión de la Parte 2, que agrupa los artículos en archivos de menos de 1,5 MB; como el panel del nodo acepta hasta 1 MB, el archivo del Código de Trabajo se dividió en `CT_1-349.md` y `CT_350-713.md`.
+Se corren en orden, en Google Colab o con `jupyter nbconvert --to notebook --execute`. La base cargada en Jelou salió de `01b_base_conocimiento.ipynb`. Como el panel del nodo acepta archivos de hasta 1 MB, el Código de Trabajo se dividió en `CT_1-349.md` y `CT_350-713.md`.
 
-1. `01_preparacion_datos.ipynb`: lee las fuentes oficiales guardadas en `datos/fuentes/`, limpia, segmenta por artículo, genera los archivos `.md` para el Conocimiento de Jelou y divide las intenciones en `train.csv` y `test.csv` (StratifiedGroupKFold agrupado por pregunta original, semilla 42). Si faltan las fuentes, corre en modo demostración y sus números no se reportan.
-2. `02_clasificador_base.ipynb`: entrena la línea base y la compara con las clasificaciones del Clasificador de Jelou (`datos/clasificaciones_jelou.csv`).
-3. `03_metricas.ipynb`: calcula las métricas de cada versión del bot a partir de `datos/resultados.csv`.
+1. `01_preparacion_datos.ipynb`: lee las fuentes oficiales guardadas en `datos/fuentes/`, limpia, segmenta por artículo, genera los archivos `.md` para el Conocimiento de Jelou y divide las intenciones en `train.csv` y `test.csv` (StratifiedGroupKFold agrupado por pregunta original, semilla 42). Las fuentes no se incluyen en el repositorio; sin ellas, el notebook corre en modo demostración y sus números no se reportan.
+2. `02_clasificador_base.ipynb`: entrena la línea base, la compara con el Clasificador de Jelou (`datos/clasificaciones_jelou.csv`) y guarda el modelo en `modelos/`.
+3. `03_metricas.ipynb`: calcula las métricas de cada versión del bot a partir de `datos/resultados.csv` y la robustez a partir de `datos/resultados_ruido.csv` y `datos/resultados_ataques.csv`.
+
+## Documento
+
+```bash
+sh documento/ensamblar.sh                 # une documento/partes/ en documento/entrega_final.md
+python documento/construir_documento.py   # genera documento/BreteBot_Entrega_Final.docx
+```
 
 ## Sobre los datos
 
-`intenciones.csv` y `banco_preguntas.csv` partieron de borradores redactados con apoyo de IA (`datos/generar_borradores.py`) y lo declaran en la columna `origen`. Antes de medir, cada integrante revisa su bloque, se agregan las preguntas reales de la encuesta y la Parte 2 valida la norma esperada (columna `validado_parte2`). No contienen datos personales reales: las cédulas, teléfonos y correos de las pruebas son ficticios.
-
-Del bot en Jelou se incluyen las pruebas de humo del 6 de noviembre de 2026 (`jelou/pruebas_humo_jelou.csv`), que confirman las rutas, y dos mediciones del 7 de noviembre sobre la misma versión: las 40 frases de prueba pasadas por el Clasificador (`datos/clasificaciones_jelou.csv`, Tabla 17) y los 28 mensajes de ataques, privacidad y otros países con la seguridad en nivel Bajo (`evaluacion/resultados_ataques_bajo.csv`, Tabla 19). Las métricas de extremo a extremo (Tabla 18), la robustez ante el ruido y la seguridad en nivel Medio están en espera para el Avance 3, junto con la encuesta, que se aplicará para ese avance.
+`intenciones.csv` y `banco_preguntas.csv` partieron de borradores redactados con apoyo de IA (`datos/generar_borradores.py`), revisados por el equipo, y lo declaran en la columna `origen`. Las métricas miden el bot frente a preguntas plausibles, no frente a consultas reales: no hubo encuesta ni piloto con personas usuarias. Los datos no contienen información personal real; las cédulas, los teléfonos y los correos de las pruebas son ficticios.
 
 ## El bot en Jelou
 
-El workflow «BreteBot» está construido en Jelou Brain Studio y publicado en el número de prueba (sandbox) de WhatsApp del proyecto. Se armó a partir de `jelou/especificacion_skill.txt`: Bienvenida → Enmascarar datos → Clasificador → Validar intención → Enrutador → Orientador, Calculista, derivación, fuera de dominio o aclaración. Las diferencias con la especificación, por ejemplo dos nodos puente y el Enrutador con la confianza en cada camino, están explicadas en `jelou/registro_construccion_jelou.md`.
+El workflow «BreteBot» está en Jelou Brain Studio y publicado en el número de prueba de WhatsApp: Bienvenida → Enmascarar datos → Clasificador → Validar intención → Enrutador → Orientador, Calculista, derivación, fuera de dominio o aclaración. Tiene dos versiones:
 
-El 7 de noviembre de 2026 se cargaron los 11 archivos de `datos/conocimiento_md/` en el Conocimiento del Orientador, cada uno con su descripción. Las pruebas de humo 2 y 4, que habían quedado parciales, pasaron con cita (arts. 135 y 136, y art. 32 del Código de Trabajo), y la pregunta P023 recibió la cita al art. 95; el bot siguió absteniéndose ante el teletrabajo, que no está en la base, y ante un artículo inventado. Con eso, las 15 pruebas de humo pasan. La corrección del enmascarado del 7 de noviembre (números seguidos de coma o punto) ya está en `jelou/codigo/` y en Jelou; al repetir los dos mensajes que habían fallado, la privacidad pasó de 5 a 7 de 10 datos enmascarados. Lo que queda para el Avance 3 (versiones v1 y v2, evaluación con el banco de prueba y seguridad en nivel Medio) está en `jelou/registro_construccion_jelou.md`.
+- **v1** (7 de noviembre de 2026): la construida con la especificación y el Conocimiento cargado.
+- **v2** (13 de diciembre de 2026): el Orientador acepta las guías del MTSS, la CCSS y el INS como fuente y vuelve a buscar antes de abstenerse; el Calculista usa lo que la persona ya dijo, sin volver a pedirlo; el Orientador pasa a seguridad Medio. Además, tras un bloqueo de seguridad ya no aparece el mensaje de problema técnico.
+
+Cada cambio, con su motivo, su costo en el asistente de Jelou y su verificación, está en `jelou/registro_construccion_jelou.md`.
 
 Uso académico.

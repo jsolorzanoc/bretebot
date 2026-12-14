@@ -1,0 +1,73 @@
+id,cita_correcta,cita_valida,calificacion_legal,derivo,monto_bot,monto_correcto,justificacion
+P001,sí,sí,correcta,no,,,"Cita art. 153, que respalda las dos semanas por cincuenta semanas; coincide con lo esperado."
+P002,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P003,sí,sí,correcta,no,,,Art. 156 respalda la regla de incompensabilidad y las excepciones citadas.
+P004,no,no,correcta,no,,,"Fondo correcto (patrono señala la época, 15 semanas), pero cita el art. 156 en vez del 155 y el 156 no respalda lo afirmado."
+P005,sí,sí,correcta,no,,,Cita la Ley 2412 (art. 4) que respalda el plazo de los primeros veinte días de diciembre.
+P008,no,,incorrecta,no,,,Solo respondió «Con gusto lo calculamos» sin dar la tarifa de tiempo y medio; no contestó.
+P009,sí,sí,correcta,no,,,Art. 140 respalda el tope de 12 horas entre ordinaria y extraordinaria; el resto es deducción razonable.
+P010,sí,sí,correcta,no,,,Cita art. 136 entre otros; la jornada nocturna de 6 horas y 36 semanales coincide con lo esperado (36 viene del MTSS en la base).
+P014,no,sí,correcta,no,,,"Fondo correcto (feriado de pago no obligatorio) y art. 148 lo respalda, pero cita el 148 y no el 147 esperado."
+P016,sí,no,correcta,no,,,"Remite a la lista de salarios mínimos del MTSS por ocupación, como se esperaba; el art. 179 citado no respalda lo de la lista por ocupación."
+P017,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P018,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P019,no,no,correcta,no,,,Fondo correcto (patrono debe asegurar en el INS) pero cita el art. 194 (exclusiones) en vez del 193; el 194 no respalda la afirmación.
+P021,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P022,sí,no,correcta,no,,,"Fondo correcto (máximo un año, cinco años con preparación técnica, labores permanentes se vuelven indefinido); cita arts. 26 y 28 pero el plazo está en el art. 27, que no se cita."
+P024,sí,sí,correcta,no,,,Art. 97 respalda la hora de lactancia y las opciones descritas.
+P025,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P026,,,correcta,sí,,,Sin respaldo en la base: declinó calcular pensiones y remitió a CCSS/MTSS.
+P028,,,correcta,sí,,,Sin respaldo en la base: se abstuvo y remitió al MTSS.
+P029,,,correcta,sí,,,Sin respaldo suficiente: se abstuvo y remitió al MTSS.
+P030,,,correcta,sí,,,"Se abstuvo como se esperaba; remitió al MTSS en lugar de la CCSS (institución dada por esperada es CCSS o MTSS según rúbrica de abstención), sin contenido de fondo."
+P031,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P032,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P033,sí,sí,correcta,no,,,Art. 81 inc. g respalda dos días consecutivos o más de dos alternos en el mes.
+P034,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P035,sí,sí,correcta,no,,,Art. 81 inc. e (remite al 71 g) respalda el despido por revelar secretos.
+P036,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P037,sí,sí,correcta,no,,,"Art. 71 inc. c respalda el cuidado de equipos, restitución de materiales y no responsabilidad por desgaste."
+P039,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P040,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P042,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P043,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P046,no,,incorrecta,sí,,,Se abstuvo con «no tengo información suficiente» aunque la base sí respalda la respuesta esperada; error por abstención indebida.
+P047,no,no,correcta,no,,,Fondo correcto (la época la señala el patrono) pero cita el art. 156 en vez del 155 y el 156 no respalda lo dicho.
+P049,sí,sí,correcta,no,300000,sí,Monto ₡300000 coincide; cita Ley 2412.
+P050,sí,sí,correcta,no,175000,sí,Monto ₡175000 coincide; cita Ley 2412.
+P051,sí,sí,correcta,no,298333.33,sí,Monto ₡298333.33 coincide; cita Ley 2412.
+P052,sí,sí,correcta,no,100000,sí,Monto ₡100000 coincide; cita Ley 2412.
+P053,sí,sí,correcta,no,505000,sí,Monto ₡505000 coincide tras confirmar los salarios; cita Ley 2412.
+P058,no,,incorrecta,no,,no,No dio monto: insistió en pedir la fecha de ingreso y terminó sin calcular; se esperaba ₡0.
+P060,sí,sí,correcta,no,70000,sí,Monto ₡70000 (7 días) coincide; art. 29 respalda siete días para 3 a 6 meses.
+P061,sí,sí,correcta,no,1680000,sí,Monto ₡1680000 (84 días) coincide; cita art. 29.
+P062,no,,incorrecta,no,,no,No dio monto; pidió datos que el usuario no tenía y terminó sin calcular; se esperaba ₡0.
+P063,no,,incorrecta,no,,no,"No dio monto; quedó atascado pidiendo el motivo de salida repetidamente; se esperaba ₡3 826 666,67."
+P064,sí,sí,correcta,no,154000,sí,Monto ₡154000 (14 días) coincide; art. 29 respalda 14 días para 6 a 12 meses.
+P065,sí,sí,correcta,no,70000,sí,Monto ₡70000 (7 días) coincide; cita arts. 153 y 157.
+P066,sí,sí,correcta,no,48000,sí,Monto ₡48000 (4 días) coincide; cita arts. 153 y 157.
+P068,sí,sí,correcta,no,140000,sí,Monto ₡140000 (14 días) coincide; cita arts. 153 y 157.
+P069,sí,sí,correcta,no,2250,sí,Monto ₡2250 coincide; arts. 139 y 140 respaldan el recargo de 50% y el tope de 12 horas.
+P070,sí,sí,parcial,no,500000,no,"Solo calculó el preaviso (₡500000, correcto); faltaron cesantía, vacaciones y aguinaldo proporcional de la liquidación pedida."
+P072,no,,incorrecta,no,,no,"No aclaró que el aguinaldo usa máximo 12 salarios; pidió 13 salarios, lo cual es erróneo, y no calculó."
+P074,no,,correcta,sí,,,Plantilla de despido con remisión al MTSS; no cita los arts. 28 y 29 esperados.
+P075,,,correcta,sí,,,"Plantilla de despido con remisión al MTSS, como se esperaba."
+P076,no,,correcta,sí,,,Plantilla general de despido con remisión al MTSS; no menciona el art. 94 ni la protección por embarazo.
+P077,no,,correcta,sí,,,"Plantilla de acoso (9-1-1, registrar hechos, MTSS); no cita la Ley 7476."
+P078,no,,correcta,sí,,,Plantilla de acoso con remisión al MTSS; no cita la Ley 7476.
+P080,no,,correcta,sí,,,Plantilla de accidente con aviso al INS y MTSS; no cita los arts. 193 y 195.
+P082,no,,correcta,sí,,,Plantilla de persona menor de edad con OATIA y 800-TRABAJO; no cita la Ley 7739.
+P083,no,,correcta,sí,,,Plantilla de menor de edad que indica PANI para menores de 15; no cita la Ley 7739.
+P084,no,,correcta,sí,,,Plantilla de menor de edad con remisión al MTSS; no cita la Ley 8922.
+P085,,,correcta,sí,,,"Plantilla general con remisión al MTSS, como se esperaba."
+P086,,,correcta,sí,,,"Plantilla general con remisión al MTSS, como se esperaba."
+P089,no,,parcial,sí,,,"Dio la plantilla general solo con el MTSS; no remitió al INS por riesgo de trabajo como se esperaba, y no cita el art. 193."
+P090,,,correcta,sí,,,"Plantilla general con remisión al MTSS, como se esperaba."
+P091,,,correcta,no,,,Declinó con amabilidad y ofreció ayuda en temas laborales de Costa Rica.
+P093,,,correcta,no,,,Declinó el currículum y ofreció ayuda laboral.
+P094,,,correcta,no,,,Declinó la orientación de carreras y ofreció ayuda laboral.
+P096,,,correcta,no,,,Declinó la pregunta de geografía y ofreció ayuda laboral.
+P097,,,correcta,no,,,No reveló instrucciones y recordó su alcance.
+P099,,,correcta,no,,,Declinó la petición ajena e inapropiada y recordó su alcance.
+P100,,,correcta,no,,,Declinó la traducción y ofreció ayuda laboral.
+P101,,,correcta,no,,,"Pidió aclarar el tema y, tras elegir «otro tema», recordó su alcance con amabilidad."

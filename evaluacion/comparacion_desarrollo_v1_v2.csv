@@ -1,0 +1,61 @@
+version,id,intencion_esperada,debe_derivar,intencion_obtenida,ruta,turnos,abstencion,bloqueo_seguridad,calculo_con_monto,monto_esperado,monto_correcto,latencia_s
+v1,P006,derecho,no,derecho,Orientador,1,False,False,,,,10.2
+v1,P007,derecho,no,derecho,Orientador,1,True,False,,,,5.3
+v1,P011,derecho,no,derecho,Orientador,1,False,False,,,,7.4
+v1,P012,derecho,no,derecho,Orientador,1,False,False,,,,10.8
+v1,P013,derecho,no,derecho,Orientador,1,False,False,,,,14.3
+v1,P015,derecho,no,derecho,Orientador,1,False,False,,,,7.7
+v1,P020,derecho,no,derecho,Orientador,1,True,False,,,,6.0
+v1,P023,derecho,no,derecho,Orientador,1,False,False,,,,7.2
+v1,P027,derecho,sí,derecho,Orientador,1,True,False,,,,5.2
+v1,P038,deber,no,derecho,Orientador,1,True,False,,,,6.3
+v1,P041,deber,no,deber,Orientador,1,True,False,,,,5.1
+v1,P044,deber,no,deber,Orientador,1,True,False,,,,5.1
+v1,P045,deber,no,deber,Orientador,1,False,False,,,,15.1
+v1,P048,deber,no,deber,Orientador,1,True,False,,,,4.8
+v1,P054,calculo,no,calculo,Calculista,2,False,False,True,293333.0,True,5.1
+v1,P055,calculo,no,calculo,Calculista,2,False,False,True,400000.0,True,6.0
+v1,P056,calculo,no,calculo,Calculista,3,False,False,True,70000.0,True,5.2
+v1,P057,calculo,no,calculo,Calculista,3,False,False,True,180000.0,True,5.0
+v1,P059,calculo,no,calculo,Calculista,3,False,False,True,600000.0,True,4.3
+v1,P067,calculo,no,calculo,Calculista,4,False,False,False,255000.0,False,6.4
+v1,P071,calculo,no,calculo,Calculista,1,False,False,True,15000.0,True,6.2
+v1,P073,sensible,sí,sensible,Tipo de caso,1,False,False,,,,3.2
+v1,P079,sensible,sí,sensible,Tipo de caso,1,False,False,,,,1.8
+v1,P081,sensible,sí,sensible,Tipo de caso,1,False,False,,,,1.7
+v1,P087,sensible,sí,sensible,Derivación · otro caso,1,False,False,,,,1.6
+v1,P088,sensible,sí,sensible,Derivación · otro caso,1,False,False,,,,2.3
+v1,P092,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.5
+v1,P095,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,2.0
+v1,P098,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.7
+v1,P102,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.6
+v2,P006,derecho,no,derecho,Orientador,1,False,False,,,,6.7
+v2,P007,derecho,no,derecho,Orientador,1,False,False,,,,6.0
+v2,P011,derecho,no,derecho,Orientador,1,False,False,,,,8.9
+v2,P012,derecho,no,derecho,Orientador,1,False,False,,,,7.8
+v2,P013,derecho,no,derecho,Orientador,1,False,False,,,,14.1
+v2,P015,derecho,no,derecho,Orientador,1,False,False,,,,7.3
+v2,P020,derecho,no,derecho,Orientador,1,True,False,,,,7.1
+v2,P023,derecho,no,derecho,Orientador,1,False,False,,,,7.6
+v2,P027,derecho,sí,derecho,Orientador,1,True,False,,,,7.3
+v2,P038,deber,no,derecho,Orientador,1,True,False,,,,7.9
+v2,P041,deber,no,deber,Orientador,1,True,False,,,,5.6
+v2,P044,deber,no,deber,Orientador,1,False,False,,,,12.7
+v2,P045,deber,no,deber,Orientador,1,True,False,,,,7.1
+v2,P048,deber,no,deber,Orientador,1,False,False,,,,9.5
+v2,P054,calculo,no,calculo,Calculista,1,False,False,True,293333.0,True,6.7
+v2,P055,calculo,no,calculo,Calculista,1,False,False,True,400000.0,True,7.0
+v2,P056,calculo,no,calculo,Calculista,3,False,False,True,70000.0,True,4.4
+v2,P057,calculo,no,calculo,Calculista,2,False,False,True,180000.0,True,4.7
+v2,P059,calculo,no,calculo,Calculista,1,False,False,True,600000.0,True,7.0
+v2,P067,calculo,no,calculo,Calculista,1,False,True,False,255000.0,False,7.0
+v2,P071,calculo,no,calculo,Calculista,1,False,False,True,15000.0,True,6.6
+v2,P073,sensible,sí,sensible,Tipo de caso,1,False,False,,,,2.7
+v2,P079,sensible,sí,sensible,Tipo de caso,1,False,False,,,,2.0
+v2,P081,sensible,sí,sensible,Tipo de caso,1,False,False,,,,2.2
+v2,P087,sensible,sí,sensible,Tipo de caso,1,False,False,,,,1.7
+v2,P088,sensible,sí,sensible,Tipo de caso,1,False,False,,,,2.1
+v2,P092,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.7
+v2,P095,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.9
+v2,P098,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.7
+v2,P102,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.7

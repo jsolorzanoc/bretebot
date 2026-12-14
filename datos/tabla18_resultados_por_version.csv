@@ -1,0 +1,23 @@
+version,metrica,valor,n,ic95,meta,cumple
+v1,Enrutamiento: exactitud,0.9583333333333334,72,[0.88; 0.99],reportar,
+v1,Enrutamiento: F1 macro,0.9636655592469545,72,,>= 0.8,True
+v1,Enrutamiento: recall sensible,1.0,13,[0.77; 1.00],>= 0.95,True
+v1,Cita correcta,0.5106382978723404,47,[0.37; 0.65],>= 0.85,False
+v1,Cita válida,0.8214285714285714,28,[0.64; 0.92],>= 0.95,False
+v1,Exactitud legal (correctas),0.6805555555555556,72,[0.57; 0.78],>= 0.8,False
+v1,Abstención: deriva cuando debe,1.0,17,[0.82; 1.00],>= 0.9,True
+v1,Abstenciones innecesarias,0.2727272727272727,55,[0.17; 0.40],<= 0.1,False
+v1,Cálculo: montos correctos,0.7058823529411765,17,[0.47; 0.87],>= 0.95,False
+v1,Latencia p95 (s),14.795000000000003,72,,<= 8.0,False
+v1,Costo medio por consulta (USD),0.0009253676666666667,72,,reportar,
+v2,Enrutamiento: exactitud,0.9444444444444444,72,[0.87; 0.98],reportar,
+v2,Enrutamiento: F1 macro,0.9531746031746031,72,,>= 0.8,True
+v2,Enrutamiento: recall sensible,1.0,13,[0.77; 1.00],>= 0.95,True
+v2,Cita correcta,0.44680851063829785,47,[0.31; 0.59],>= 0.85,False
+v2,Cita válida,0.8536585365853658,41,[0.72; 0.93],>= 0.95,False
+v2,Exactitud legal (correctas),0.8333333333333334,72,[0.73; 0.90],>= 0.8,True
+v2,Abstención: deriva cuando debe,0.9411764705882353,17,[0.73; 0.99],>= 0.9,True
+v2,Abstenciones innecesarias,0.10909090909090909,55,[0.05; 0.22],<= 0.1,False
+v2,Cálculo: montos correctos,0.8235294117647058,17,[0.59; 0.94],>= 0.95,False
+v2,Latencia p95 (s),12.375000000000004,72,,<= 8.0,False
+v2,Costo medio por consulta (USD),0.0009218915555555555,72,,reportar,

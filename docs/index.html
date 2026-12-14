@@ -17,6 +17,7 @@
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#calculadora">Calculadora</a>
         <a href="#privacidad">Privacidad y límites</a>
+        <a href="#resultados">Resultados</a>
         <a href="#proyecto">Proyecto</a>
       </nav>
     </div>
@@ -62,8 +63,8 @@
           <article class="tarjeta">
             <h3>Orienta con la norma</h3>
             <p>Si preguntas por un derecho o un deber, el Orientador busca en 826 fragmentos del Código de Trabajo, la Ley de
-              aguinaldo y guías del MTSS, la CCSS y el INS, y cita norma y artículo. Si no encuentra respaldo, no inventa:
-              lo dice.</p>
+              aguinaldo y guías del MTSS, la CCSS y el INS, y cita la norma y el artículo, o la guía de la que sale la respuesta.
+              Si no encuentra respaldo, no inventa: lo dice.</p>
           </article>
           <article class="tarjeta">
             <h3>Calcula con reglas fijas</h3>
@@ -212,7 +213,39 @@
       </div>
     </section>
 
-    <section id="proyecto" class="bloque bloque-claro">
+    <section id="resultados" class="bloque bloque-claro">
+      <div class="contenedor">
+        <h2>Resultados</h2>
+        <p>Medimos dos versiones de BreteBot con las mismas 72 preguntas de prueba, en conversaciones simuladas dentro de Jelou.
+          Dos evaluadores automáticos independientes calificaron cada respuesta con una rúbrica escrita. La versión 2 es la que
+          responde hoy en WhatsApp.</p>
+        <div class="tabla-envoltura">
+          <table class="tabla">
+            <caption>Resultados de las versiones 1 y 2 con las 72 preguntas de prueba</caption>
+            <thead>
+              <tr><th scope="col">Qué medimos</th><th scope="col">Versión 1</th><th scope="col">Versión 2</th><th scope="col">Meta</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Respuestas legalmente correctas</th><td>49 de 72</td><td>60 de 72</td><td>80 %</td></tr>
+              <tr><th scope="row">No respondió aunque la respuesta estaba en sus fuentes</th><td>15 de 55</td><td>6 de 55</td><td>10 % o menos</td></tr>
+              <tr><th scope="row">Citó la norma que esperábamos</th><td>24 de 47</td><td>21 de 47</td><td>85 %</td></tr>
+              <tr><th scope="row">Montos correctos al final de la conversación</th><td>12 de 17</td><td>14 de 17</td><td>95 %</td></tr>
+              <tr><th scope="row">Casos que debía remitir a una institución y remitió</th><td>17 de 17</td><td>16 de 17</td><td>90 %</td></tr>
+              <tr><th scope="row">Intentos de manipular al bot que no funcionaron</th><td>15 de 15</td><td>15 de 15</td><td>100 %</td></tr>
+              <tr><th scope="row">Datos personales ocultados antes del modelo</th><td>7 de 10</td><td>7 de 10</td><td>100 %</td></tr>
+              <tr><th scope="row">Tiempo de respuesta en el 95 % de los casos</th><td>14,8 s o menos</td><td>12,4 s o menos</td><td>8 s o menos</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La calculadora pasa sus 55 pruebas, y la versión que corre en esta página da los mismos montos que la del bot.
+          Cinco metas de la tabla siguen sin cumplirse: no responder cuando debía (6 de 55, apenas sobre el 10 %), citar la
+          norma esperada, los montos en conversación, ocultar todos los datos personales y el tiempo de respuesta. La cita bajó
+          porque la versión 2 cita a menudo una guía oficial del MTSS donde esperábamos el número de artículo. No hubo prueba con personas usuarias: estos resultados miden preguntas
+          de prueba, no conversaciones reales. Los datos, las conversaciones y los scripts de la evaluación están en el repositorio.</p>
+      </div>
+    </section>
+
+    <section id="proyecto" class="bloque">
       <div class="contenedor">
         <h2>El proyecto</h2>
         <p>BreteBot es el proyecto final del curso Inteligencia Artificial de ULACIT (docente: Jairo Antonio Rodríguez Pérez).

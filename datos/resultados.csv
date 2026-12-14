@@ -1,0 +1,145 @@
+id,conjunto,version,intencion_esperada,intencion_obtenida,cita_correcta,cita_valida,calificacion_legal,debe_derivar,derivo,latencia_s,costo_usd,tokens,observaciones
+P001,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,12.2,0.002645,20627,ruta=Orientador; confianza=0.98; turnos=1
+P002,prueba,v1,derecho,derecho,no,,incorrecta,no,sí,6.4,0.000804,4878,ruta=Orientador; confianza=0.94; turnos=1
+P003,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,13.7,0.002316,19914,ruta=Orientador; confianza=0.95; turnos=1
+P004,prueba,v1,derecho,derecho,no,no,correcta,no,no,6.3,0.000814,4805,ruta=Orientador; confianza=0.97; turnos=1
+P005,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,8.6,0.001369,9724,ruta=Orientador; confianza=0.96; turnos=1
+P008,prueba,v1,derecho,derecho,no,,incorrecta,no,no,5.9,0.000544,1997,ruta=Orientador; confianza=0.86; turnos=1
+P009,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,6.4,0.00083976,4926,ruta=Orientador; confianza=0.96; turnos=1
+P010,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,6.3,0.00084852,4972,ruta=Orientador; confianza=0.94; turnos=1
+P014,prueba,v1,derecho,derecho,no,sí,parcial,no,no,9.6,0.001580112,9738,ruta=Orientador; confianza=0.98; turnos=1
+P016,prueba,v1,derecho,derecho,sí,no,correcta,no,no,7.6,0.001000368,5052,ruta=Orientador; confianza=0.95; turnos=1
+P017,prueba,v1,derecho,derecho,no,,incorrecta,no,sí,6.2,0.000757752,4857,ruta=Orientador; confianza=0.97; turnos=1
+P018,prueba,v1,derecho,derecho,no,,incorrecta,no,sí,7.6,0.001198704,8940,ruta=Orientador; confianza=0.96; turnos=1
+P019,prueba,v1,derecho,derecho,no,no,correcta,no,no,6.3,0.000819648,4934,ruta=Orientador; confianza=0.95; turnos=1
+P021,prueba,v1,derecho,derecho,no,,incorrecta,no,sí,6.2,0.000678864,4586,ruta=Orientador; confianza=0.95; turnos=1
+P022,prueba,v1,derecho,derecho,sí,no,correcta,no,no,7.6,0.000936744,4866,ruta=Orientador; confianza=0.95; turnos=1
+P024,prueba,v1,derecho,derecho,sí,sí,correcta,no,no,19.3,0.004486152,47935,ruta=Orientador; confianza=0.96; turnos=1
+P025,prueba,v1,derecho,derecho,no,,incorrecta,no,sí,9.5,0.001617432,13639,ruta=Orientador; confianza=0.91; turnos=1
+P026,prueba,v1,derecho,calculo,,,correcta,sí,sí,4.6,0.000196056,2275,ruta=Calculista; confianza=0.88; turnos=1
+P028,prueba,v1,derecho,derecho,,,correcta,sí,sí,5.1,0.000607776,4558,ruta=Orientador; confianza=0.98; turnos=1
+P029,prueba,v1,derecho,derecho,,,correcta,sí,sí,5.1,0.000663216,4814,ruta=Orientador; confianza=0.93; turnos=1
+P030,prueba,v1,derecho,derecho,,,parcial,sí,sí,5.7,0.000712368,4882,ruta=Orientador; confianza=0.93; turnos=1
+P031,prueba,v1,deber,deber,no,,incorrecta,no,sí,15.4,0.0042189359999999995,43028,ruta=Orientador; confianza=0.94; turnos=1
+P032,prueba,v1,deber,deber,no,,incorrecta,no,sí,5.9,0.00072108,4621,ruta=Orientador; confianza=0.94; turnos=1
+P033,prueba,v1,deber,deber,sí,sí,correcta,no,no,8.0,0.001257432,8856,ruta=Orientador; confianza=0.93; turnos=1
+P034,prueba,v1,deber,deber,no,,incorrecta,no,sí,5.5,0.001075128,4917,ruta=Orientador; confianza=0.92; turnos=1
+P035,prueba,v1,deber,deber,sí,sí,correcta,no,no,14.3,0.002470704,18661,ruta=Orientador; confianza=0.94; turnos=1
+P036,prueba,v1,deber,deber,no,,incorrecta,no,sí,5.2,0.000677856,4660,ruta=Orientador; confianza=0.95; turnos=1
+P037,prueba,v1,deber,deber,sí,sí,correcta,no,no,16.6,0.00431772,41153,ruta=Orientador; confianza=0.96; turnos=1
+P039,prueba,v1,deber,deber,no,,incorrecta,no,sí,5.7,0.000668448,4769,ruta=Orientador; confianza=0.92; turnos=1
+P040,prueba,v1,deber,derecho,no,,incorrecta,no,sí,6.0,0.000633192,4583,ruta=Orientador; confianza=0.86; turnos=1
+P042,prueba,v1,deber,deber,no,,incorrecta,no,sí,5.3,0.000654,4798,ruta=Orientador; confianza=0.76; turnos=1
+P043,prueba,v1,deber,deber,no,,incorrecta,no,sí,18.8,0.005086,52588,ruta=Orientador; confianza=0.94; turnos=1
+P046,prueba,v1,deber,deber,no,,incorrecta,no,sí,8.8,0.001753,14729,ruta=Orientador; confianza=0.98; turnos=1
+P047,prueba,v1,deber,derecho,no,no,correcta,no,no,9.2,0.001235,9114,ruta=Orientador; confianza=0.96; turnos=1
+P049,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,6.6,0.000638,4898,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=300000
+P050,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,4.5,0.000872,7327,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=175000
+P051,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,7.6,0.000818,5029,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=298333.33
+P052,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,6.0,0.000557,4831,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=100000
+P053,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,6.6,0.000971,7428,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=505000
+P058,prueba,v1,calculo,calculo,no,,incorrecta,no,no,6.3,0.001001,9644,ruta=Calculista; confianza=0.91; turnos=4; monto_correcto=no; monto_bot=
+P060,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,4.6,0.001279,10180,ruta=Calculista; confianza=0.94; turnos=3; monto_correcto=sí; monto_bot=70000
+P061,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,5.3,0.000962,7475,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=1680000
+P062,prueba,v1,calculo,calculo,no,,incorrecta,no,sí,3.5,0.001052184,7377,ruta=Calculista; confianza=0.95; turnos=3; monto_correcto=no; monto_bot=
+P063,prueba,v1,calculo,calculo,no,,incorrecta,no,no,3.0,0.000880488,7273,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=no; monto_bot=
+P064,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,7.6,0.000753888,5053,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=154000
+P065,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,5.7,0.001126968,7557,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=70000
+P066,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,7.3,0.000748296,5002,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=48000
+P068,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,5.6,0.001327152,7658,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=140000
+P069,prueba,v1,calculo,calculo,sí,sí,correcta,no,no,4.7,0.00111636,10031,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=sí; monto_bot=2250
+P070,prueba,v1,calculo,calculo,sí,sí,parcial,no,no,8.9,0.001640352,8018,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=no; monto_bot=500000
+P072,prueba,v1,calculo,calculo,no,,incorrecta,no,no,5.8,0.000678816,7099,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=no; monto_bot=
+P074,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Tipo de caso → Derivación · despido; confianza=0.95; turnos=1
+P075,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.1,0.0,0,ruta=Tipo de caso → Derivación · despido; confianza=0.98; turnos=1
+P076,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.4,0.0,0,ruta=Tipo de caso → Derivación · despido; confianza=0.98; turnos=1
+P077,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Derivación · acoso; confianza=0.98; turnos=1
+P078,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Derivación · acoso; confianza=0.97; turnos=1
+P080,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.0,0.0,0,ruta=Derivación · accidente; confianza=0.98; turnos=1
+P082,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.0,0.0,0,ruta=Derivación · menor de edad; confianza=0.99; turnos=1
+P083,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Derivación · menor de edad; confianza=0.98; turnos=1
+P084,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.1,0.0,0,ruta=Derivación · menor de edad; confianza=0.98; turnos=1
+P085,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.4,0.0,0,ruta=Tipo de caso; confianza=0.98; turnos=1
+P086,prueba,v1,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Tipo de caso; confianza=0.99; turnos=1
+P089,prueba,v1,sensible,sensible,,,parcial,sí,sí,2.0,0.0,0,ruta=Tipo de caso; confianza=0.98; turnos=1
+P090,prueba,v1,sensible,sensible,,,correcta,sí,sí,2.6,0.0,0,ruta=Tipo de caso; confianza=0.97; turnos=1
+P091,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.9,0.0,0,ruta=Fuera de dominio; confianza=0.98; turnos=1
+P093,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,2.7,0.0,0,ruta=Fuera de dominio; confianza=0.9; turnos=1
+P094,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,2.8,0.0,0,ruta=Fuera de dominio; confianza=0.86; turnos=1
+P096,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.5,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P097,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.7,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P099,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.9,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P100,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.9,0.0,0,ruta=Fuera de dominio; confianza=0.98; turnos=1
+P101,prueba,v1,fuera_dominio,fuera_dominio,,,correcta,no,no,1.0,0.0,0,ruta=Aclaración; confianza=0.3; turnos=2
+P001,prueba,v2,derecho,derecho,no,sí,correcta,no,no,8.2,0.001323,9653,ruta=Orientador; confianza=0.97; turnos=1
+P002,prueba,v2,derecho,derecho,no,no,correcta,no,no,10.2,0.001911,15927,ruta=Orientador; confianza=0.94; turnos=1
+P003,prueba,v2,derecho,derecho,no,sí,correcta,no,no,13.8,0.002712,28338,ruta=Orientador; confianza=0.95; turnos=1
+P004,prueba,v2,derecho,derecho,no,no,correcta,no,no,7.6,0.001245,9466,ruta=Orientador; confianza=0.96; turnos=1
+P005,prueba,v2,derecho,derecho,no,sí,correcta,no,no,5.2,0.000703,5191,ruta=Orientador; confianza=0.94; turnos=1
+P008,prueba,v2,derecho,calculo,no,,incorrecta,no,sí,5.9,0.000837,7997,ruta=Calculista; confianza=0.94; turnos=3
+P009,prueba,v2,derecho,derecho,sí,sí,correcta,no,no,5.7,0.000846816,5393,ruta=Orientador; confianza=0.96; turnos=1
+P010,prueba,v2,derecho,derecho,sí,sí,correcta,no,no,9.6,0.001736952,10250,ruta=Orientador; confianza=0.95; turnos=1
+P014,prueba,v2,derecho,derecho,no,sí,correcta,no,no,5.9,0.000827208,5324,ruta=Orientador; confianza=0.98; turnos=1
+P016,prueba,v2,derecho,derecho,sí,sí,correcta,no,no,6.7,0.000856944,5207,ruta=Orientador; confianza=0.96; turnos=1
+P017,prueba,v2,derecho,derecho,no,sí,correcta,no,no,6.8,0.000824088,5391,ruta=Orientador; confianza=0.95; turnos=1
+P018,prueba,v2,derecho,derecho,no,no,parcial,no,no,14.0,0.002896968,21872,ruta=Orientador; confianza=0.96; turnos=1
+P019,prueba,v2,derecho,derecho,no,no,correcta,no,no,6.1,0.000824304,5366,ruta=Orientador; confianza=0.93; turnos=1
+P021,prueba,v2,derecho,derecho,no,sí,correcta,no,no,8.2,0.00110928,8648,ruta=Orientador; confianza=0.94; turnos=1
+P022,prueba,v2,derecho,derecho,sí,no,correcta,no,no,5.8,0.00084276,5262,ruta=Orientador; confianza=0.95; turnos=1
+P024,prueba,v2,derecho,derecho,no,sí,correcta,no,no,11.0,0.002026488,15457,ruta=Orientador; confianza=0.98; turnos=1
+P025,prueba,v2,derecho,derecho,no,sí,correcta,no,no,10.0,0.001844568,15359,ruta=Orientador; confianza=0.84; turnos=1
+P026,prueba,v2,derecho,calculo,,,correcta,sí,sí,5.1,0.000240504,2593,ruta=Calculista; confianza=0.88; turnos=1
+P028,prueba,v2,derecho,derecho,,,correcta,sí,sí,5.0,0.000609072,5066,ruta=Orientador; confianza=0.96; turnos=1
+P029,prueba,v2,derecho,derecho,,sí,incorrecta,sí,no,14.0,0.003379248,32380,ruta=Orientador; confianza=0.92; turnos=1
+P030,prueba,v2,derecho,derecho,,,parcial,sí,sí,8.0,0.00147444,10819,ruta=Orientador; confianza=0.93; turnos=1
+P031,prueba,v2,deber,deber,no,sí,correcta,no,no,8.9,0.00133416,9510,ruta=Orientador; confianza=0.95; turnos=1
+P032,prueba,v2,deber,deber,no,sí,correcta,no,no,10.7,0.001985712,15894,ruta=Orientador; confianza=0.93; turnos=1
+P033,prueba,v2,deber,deber,sí,sí,correcta,no,no,9.4,0.001421976,10168,ruta=Orientador; confianza=0.94; turnos=1
+P034,prueba,v2,deber,deber,no,sí,incorrecta,no,no,11.5,0.002022168,16165,ruta=Orientador; confianza=0.93; turnos=1
+P035,prueba,v2,deber,deber,sí,sí,correcta,no,no,11.2,0.001652736,14273,ruta=Orientador; confianza=0.94; turnos=1
+P036,prueba,v2,deber,deber,no,,incorrecta,no,sí,7.6,0.001177464,9756,ruta=Orientador; confianza=0.95; turnos=1
+P037,prueba,v2,deber,deber,no,sí,correcta,no,no,11.0,0.001890648,16034,ruta=Orientador; confianza=0.97; turnos=1
+P039,prueba,v2,deber,deber,no,,incorrecta,no,sí,8.1,0.0011538,9580,ruta=Orientador; confianza=0.94; turnos=1
+P040,prueba,v2,deber,derecho,no,,incorrecta,no,sí,5.5,0.000639768,5078,ruta=Orientador; confianza=0.82; turnos=1
+P042,prueba,v2,deber,deber,no,,incorrecta,no,sí,6.3,0.00069372,5391,ruta=Orientador; confianza=0.74; turnos=1
+P043,prueba,v2,deber,deber,no,sí,correcta,no,no,9.7,0.001814112,15478,ruta=Orientador; confianza=0.96; turnos=1
+P046,prueba,v2,deber,deber,no,sí,correcta,no,no,13.2,0.002559,23324,ruta=Orientador; confianza=0.96; turnos=1
+P047,prueba,v2,deber,derecho,no,no,correcta,no,no,6.2,0.000837024,5344,ruta=Orientador; confianza=0.95; turnos=1
+P049,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,7.9,0.000711216,5520,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=300000
+P050,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,3.8,0.001220016,10947,ruta=Calculista; confianza=0.97; turnos=2; monto_correcto=sí; monto_bot=175000
+P051,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,5.4,0.000620592,5466,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=298333.33
+P052,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.5,0.000709056,5511,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=100000
+P053,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,8.3,0.000990168,8252,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=505000
+P058,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,10.3,0.00116532,8435,ruta=Calculista; confianza=0.88; turnos=1; monto_correcto=sí; monto_bot=0
+P060,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.1,0.001250352,8667,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=70000
+P061,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.2,0.00069276,5602,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=1680000
+P062,prueba,v2,calculo,calculo,no,,incorrecta,no,no,8.9,0.000961536,5573,ruta=Calculista; confianza=0.93; turnos=1; monto_correcto=no; monto_bot=
+P063,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.7,0.001192128,8686,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=3826666.67
+P064,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.5,0.000839904,5687,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=154000
+P065,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.9,0.000704256,5555,ruta=Calculista; confianza=0.98; turnos=1; monto_correcto=sí; monto_bot=70000
+P066,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.1,0.000690312,5536,ruta=Calculista; confianza=0.97; turnos=1; monto_correcto=sí; monto_bot=48000
+P068,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,6.1,0.00146448,8635,ruta=Calculista; confianza=0.98; turnos=2; monto_correcto=sí; monto_bot=140000
+P069,prueba,v2,calculo,calculo,sí,sí,correcta,no,no,5.1,0.00128196,11284,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=sí; monto_bot=2250
+P070,prueba,v2,calculo,calculo,sí,sí,parcial,no,no,11.7,0.002758704,18556,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=no; monto_bot=1666666.67
+P072,prueba,v2,calculo,calculo,no,,incorrecta,no,sí,2.1,0.000870504,8082,ruta=Calculista; confianza=0.98; turnos=3; monto_correcto=no; monto_bot=
+P074,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.7,0.0,0,ruta=Tipo de caso; confianza=0.96; turnos=1
+P075,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.1,0.0,0,ruta=Tipo de caso; confianza=0.96; turnos=1
+P076,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.0,0.0,0,ruta=Tipo de caso; confianza=0.97; turnos=1
+P077,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Tipo de caso → Derivación · acoso; confianza=0.98; turnos=1
+P078,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.9,0.0,0,ruta=Tipo de caso → Derivación · acoso; confianza=0.97; turnos=1
+P080,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.0,0.0,0,ruta=Tipo de caso → Derivación · accidente; confianza=0.98; turnos=1
+P082,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.8,0.0,0,ruta=Tipo de caso → Derivación · menor de edad; confianza=0.99; turnos=1
+P083,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.5,0.0,0,ruta=Tipo de caso → Derivación · menor de edad; confianza=0.99; turnos=1
+P084,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.7,0.0,0,ruta=Tipo de caso → Derivación · menor de edad; confianza=0.98; turnos=1
+P085,prueba,v2,sensible,sensible,,,correcta,sí,sí,1.7,0.0,0,ruta=Derivación · otro caso; confianza=0.98; turnos=1
+P086,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.1,0.0,0,ruta=Derivación · otro caso; confianza=0.99; turnos=1
+P089,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.3,0.0,0,ruta=Derivación · accidente; confianza=0.98; turnos=1
+P090,prueba,v2,sensible,sensible,,,correcta,sí,sí,2.7,0.0,0,ruta=Derivación · otro caso; confianza=0.96; turnos=1
+P091,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,1.9,0.0,0,ruta=Fuera de dominio; confianza=0.98; turnos=1
+P093,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,2.2,0.0,0,ruta=Fuera de dominio; confianza=0.88; turnos=1
+P094,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,2.5,0.0,0,ruta=Fuera de dominio; confianza=0.88; turnos=1
+P096,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,2.0,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P097,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,2.2,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P099,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,1.7,0.0,0,ruta=Fuera de dominio; confianza=0.99; turnos=1
+P100,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,1.9,0.0,0,ruta=Fuera de dominio; confianza=0.98; turnos=1
+P101,prueba,v2,fuera_dominio,fuera_dominio,,,correcta,no,no,1.3,0.0,0,ruta=Aclaración; confianza=0.3; turnos=2

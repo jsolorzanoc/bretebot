@@ -159,7 +159,7 @@ def figura4():
     # persona usuaria y canal
     c.caja(L, 48, WL, 62, "Persona usuaria", ["joven que trabaja"])
     c.texto(L + WL + 16, 72, "escribe por el canal: Tester o WhatsApp de prueba (Jelou Apps);", 13.5, 400, C_SEC, "start")
-    c.texto(L + WL + 16, 90, "en la entrega final, el widget Web del mismo agente", 13.5, 400, C_SEC, "start")
+    c.texto(L + WL + 16, 90, "en la entrega final, también desde la página web (GitHub Pages)", 13.5, 400, C_SEC, "start")
     c.flecha([(L + WL / 2, 110), (L + WL / 2, 186)])
     # panel en línea
     c.rect(12, 124, 810, 520, "none", C_BORDE, 1.4, r=14)
@@ -202,11 +202,11 @@ def figura4():
     c.caja(L, 720, WL, 84, "Notebook 01", ["limpieza y corte", "por artículo"], tam_l=13.5)
     c.caja(L, 884, WL, 84, "Fuentes oficiales", ["SCIJ, MTSS, CCSS, INS", "(PDF en Drive)"], tam_l=13.5)
     c.flecha([(L + WL / 2, 884), (L + WL / 2, 808)])
-    c.caja(C1, 720, W, 84, "Archivos .md", ["< 2 MB cada uno,", "nombre ≤ 30"], tam_l=13.5)
+    c.caja(C1, 720, W, 84, "Archivos .md", ["< 1 MB cada uno,", "nombre ≤ 30"], tam_l=13.5)
     c.flecha([(L + WL, 762), (C1 - 4, 762)])
     c.flecha([(C1 + W / 2, 720), (C1 + W / 2, 422)], guiones="6 5")
     c.texto(C1 + W / 2 + 8, 560, "se cargan", 13, 700, C_SEC, "start")
-    c.caja(C2, 720, W, 84, "calculadora.py", ["pytest: 35 pruebas;", "mismos casos en JS"], tam_l=13.5)
+    c.caja(C2, 720, W, 84, "calculadora.py", ["pytest: 55 pruebas;", "mismos casos en JS"], tam_l=13.5)
     c.flecha([(C2 + W / 2, 720), (C2 + W / 2, 422)], guiones="6 5")
     c.texto(C2 + W / 2 + 8, 560, "se porta a JS", 13, 700, C_SEC, "start")
     c.caja(C3, 720, W, 84, "Notebook 02", ["línea base TF-IDF +", "regresión logística"], ia=True, tam_l=13.5)

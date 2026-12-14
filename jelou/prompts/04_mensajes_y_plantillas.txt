@@ -68,3 +68,12 @@ Variante después de la plantilla de despido: Hacer un cálculo | calculo · Otr
 
 === Despedida (nodo Texto) ===
 Gracias por usar BreteBot. Si necesitas más ayuda, el MTSS atiende en el 800-TRABAJO (800-872-2256). ¡Éxitos en tu brete!
+
+=== Mensajes de bloqueo de seguridad (pestaña Avanzado de cada agente; v2, 13 de diciembre de 2026, 19:37) ===
+Orientador (seguridad Medio): No puedo procesar ese mensaje. Cuéntame tu duda sobre derechos o deberes laborales en Costa Rica y con gusto te oriento.
+Calculista (seguridad Bajo): No puedo procesar ese mensaje. Cuéntame qué monto quieres calcular (aguinaldo, vacaciones, preaviso, cesantía u horas extra) y te ayudo.
+
+=== Salida de error de los agentes (v2, 13 de diciembre de 2026, 19:53) ===
+Detectar bloqueo de seguridad (nodo Código): revisa por qué falló el agente.
+¿Falla real? (nodo Condicional): si fue un bloqueo de seguridad, va a «Fin tras bloqueo de seguridad» y no envía nada más, porque el agente ya envió su mensaje de bloqueo.
+Problema técnico (nodo Texto), solo para las demás fallas: Tuvimos un problema técnico y no pude completar tu solicitud. Intenta de nuevo en unos minutos.

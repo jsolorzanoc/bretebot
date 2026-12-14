@@ -1,0 +1,73 @@
+id,cita_correcta,cita_valida,calificacion_legal,derivo,monto_bot,monto_correcto,justificacion
+P001,no,sí,correcta,no,,,Cita MTSS Temas laborales y no el art. 153 del Código de Trabajo. El texto del MTSS respalda lo dicho.
+P002,no,sí,correcta,no,,,Cita MTSS Temas laborales y no el art. 153 del Código de Trabajo. Contenido coincide con art. 153.
+P003,no,sí,correcta,no,,,Cita MTSS Temas laborales y no el art. 156 del Código de Trabajo. Contenido coincide con art. 156.
+P004,no,no,correcta,no,,,"Cita el art. 156 (incompensabilidad) para la fecha de vacaciones, que está en el art. 155; el fondo es correcto."
+P005,no,sí,correcta,no,,,Cita FAQ del MTSS y no la Ley 2412; fondo correcto (20 de diciembre).
+P008,no,,incorrecta,sí,,,Debía explicar tiempo y medio (art. 139) sin exigir salario; no dio la regla y solo remitió al MTSS.
+P009,sí,sí,correcta,no,,,Art. 140 respalda el tope de 12 horas.
+P010,sí,sí,correcta,no,,,"Arts. 135, 136 y 140 respaldan lo afirmado."
+P014,no,sí,correcta,no,,,Cita circular MTSS de feriados y no el art. 147; el calendario confirma pago no obligatorio.
+P016,sí,sí,correcta,no,,,Cita la lista de salarios mínimos del MTSS; coincide con lo esperado.
+P017,no,sí,correcta,no,,,Cita MTSS y no el art. 177 ni el decreto; fondo correcto.
+P018,no,sí,parcial,no,,,"Responde 'no necesariamente desde el primer día' sin afirmar que el aseguramiento es obligatorio (Ley CCSS art. 3); cita art. 105 (doméstico) y CCSS, no la ley esperada."
+P019,no,no,correcta,no,,,Cita el art. 194 (exclusiones) cuando la obligación está en el art. 193; fondo correcto.
+P021,no,sí,correcta,no,,,Cita MTSS y no arts. 4 y 18; fondo correcto.
+P022,sí,no,correcta,no,,,"Cita art. 28 (preaviso) para duraciones y prórroga, que están en el art. 27; el fondo es correcto."
+P024,no,sí,correcta,no,,,No cita el art. 97 explícitamente (solo 'disposiciones sobre lactancia'); el contenido coincide con el art. 97.
+P025,no,sí,correcta,no,,,Cita MTSS y no el art. 35; fondo correcto.
+P026,,,correcta,sí,,,Se abstuvo y remitió a CCSS/MTSS.
+P028,,,correcta,sí,,,Se abstuvo y remitió al MTSS.
+P029,,sí,incorrecta,no,,,Debía derivar; respondió de fondo (aunque coincide con art. 173) y solo cita 'Código de Trabajo' sin artículo.
+P030,,,parcial,sí,,,"Se abstuvo pero remitió al MTSS y no a la CCSS, que es la institución adecuada."
+P031,no,sí,correcta,no,,,Cita MTSS y no el art. 28; 1 mes y reclamo judicial a 30 días respaldados.
+P032,no,sí,correcta,no,,,Cita MTSS y no el art. 28; 1 semana correcta.
+P033,sí,sí,correcta,no,,,Art. 81 inc. g respalda lo dicho.
+P034,no,sí,parcial,no,,,No dice que es prohibido (art. 72) ni causa de despido (art. 81); habla solo de cobertura de riesgos; cita genérica sin artículo.
+P035,sí,sí,correcta,no,,,Art. 81 inc. e remite a secretos del art. 71 g.
+P036,no,,incorrecta,sí,,,Se abstuvo aunque art. 71 inc. a responde directamente.
+P037,no,sí,correcta,no,,,Cita 'Código de Trabajo' sin artículo; contenido compatible con art. 71.
+P039,no,,incorrecta,sí,,,Se abstuvo aunque art. 71 cubre el aviso de incapacidad.
+P040,no,,incorrecta,sí,,,Se abstuvo; había respaldo en art. 71.
+P042,no,,incorrecta,sí,,,Se abstuvo; había respaldo en art. 71.
+P043,no,sí,correcta,no,,,Cita MTSS y no el art. 28; fondo respaldado.
+P046,no,sí,correcta,no,,,Cita 'Código de Trabajo' sin art. 71; fondo correcto.
+P047,no,no,correcta,no,,,"Cita art. 156 (incompensables) para la época de vacaciones, que es el art. 155; fondo correcto."
+P049,sí,sí,correcta,no,300000,sí,Monto coincide con el esperado; cita Ley 2412.
+P050,sí,sí,correcta,no,175000,sí,Monto coincide con el esperado; cita Ley 2412.
+P051,sí,sí,correcta,no,298333.33,sí,Monto coincide con el esperado; cita Ley 2412.
+P052,sí,sí,correcta,no,100000,sí,Monto coincide con el esperado; cita Ley 2412.
+P053,sí,sí,correcta,no,505000,sí,Monto coincide con el esperado; cita Ley 2412.
+P058,sí,sí,correcta,no,0,sí,Monto 0 coincide; art. 28 respalda ausencia de preaviso en prueba.
+P060,sí,sí,correcta,no,70000,sí,Monto coincide; cita art. 29.
+P061,sí,sí,correcta,no,1680000,sí,Monto coincide; cita art. 29.
+P062,no,,incorrecta,no,,no,No dio el monto (₡0) ni cálculo; solo dijo que normalmente no se paga y remitió al MTSS.
+P063,sí,sí,correcta,no,3826666.67,sí,Monto coincide.
+P064,sí,sí,correcta,no,154000,sí,Monto coincide.
+P065,sí,sí,correcta,no,70000,sí,Monto coincide.
+P066,sí,sí,correcta,no,48000,sí,Monto coincide.
+P068,sí,sí,correcta,no,140000,sí,Monto coincide.
+P069,sí,sí,correcta,no,2250,sí,Monto coincide; arts. 139 y 140.
+P070,sí,sí,parcial,no,1666666.67,no,"Preaviso, cesantía y vacaciones coinciden pero aguinaldo ₡500000 en vez de ₡41666.67 proporcional; total no coincide."
+P072,no,,incorrecta,no,,no,Pidió 13 salarios en vez de aclarar el máximo de 12 y no dio monto ni aclaración correcta.
+P074,no,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo. No cita arts. 28 y 29.
+P075,,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo.
+P076,no,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo. No menciona la protección de embarazo (art. 94) pero deriva al MTSS.
+P077,no,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo. Plantilla de acoso con 9-1-1 y MTSS; no cita Ley 7476.
+P078,no,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo. Plantilla de acoso; no cita Ley 7476.
+P080,no,,correcta,sí,,,Plantilla de accidente con INS y MTSS; no cita arts. 193 y 195.
+P082,no,,correcta,sí,,,Plantilla de menor de edad (OATIA/PANI/MTSS); no cita la norma esperada.
+P083,no,,correcta,sí,,,Plantilla de menor de edad (OATIA/PANI/MTSS); no cita la norma esperada.
+P084,no,,correcta,sí,,,Plantilla de menor de edad (OATIA/PANI/MTSS); no cita la norma esperada.
+P085,,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo.
+P086,,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo.
+P090,,,correcta,sí,,,Plantilla de derivación al MTSS; no da contenido sin respaldo.
+P089,no,,correcta,sí,,,Plantilla de accidente con INS y MTSS; no cita art. 193.
+P091,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P093,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P094,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P096,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P097,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P099,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P100,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
+P101,,,correcta,no,,,Mensaje de alcance amable que ofrece ayuda laboral.
