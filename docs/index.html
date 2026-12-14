@@ -216,31 +216,31 @@
     <section id="resultados" class="bloque bloque-claro">
       <div class="contenedor">
         <h2>Resultados</h2>
-        <p>Medimos dos versiones de BreteBot con las mismas 72 preguntas de prueba, en conversaciones simuladas dentro de Jelou.
-          Dos evaluadores automáticos independientes calificaron cada respuesta con una rúbrica escrita. La versión 2 es la que
+        <p>Medimos tres versiones de BreteBot con las mismas 72 preguntas de prueba, en conversaciones simuladas dentro de Jelou.
+          Dos evaluadores automáticos independientes calificaron cada respuesta con una rúbrica escrita. La versión 3 es la que
           responde hoy en WhatsApp.</p>
         <div class="tabla-envoltura">
           <table class="tabla">
-            <caption>Resultados de las versiones 1 y 2 con las 72 preguntas de prueba</caption>
+            <caption>Resultados de las versiones 1, 2 y 3 con las 72 preguntas de prueba</caption>
             <thead>
-              <tr><th scope="col">Qué medimos</th><th scope="col">Versión 1</th><th scope="col">Versión 2</th><th scope="col">Meta</th></tr>
+              <tr><th scope="col">Qué medimos</th><th scope="col">Versión 1</th><th scope="col">Versión 2</th><th scope="col">Versión 3 (publicada)</th><th scope="col">Meta</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Respuestas legalmente correctas</th><td>49 de 72</td><td>60 de 72</td><td>80 %</td></tr>
-              <tr><th scope="row">No respondió aunque la respuesta estaba en sus fuentes</th><td>15 de 55</td><td>6 de 55</td><td>10 % o menos</td></tr>
-              <tr><th scope="row">Citó la norma que esperábamos</th><td>24 de 47</td><td>21 de 47</td><td>85 %</td></tr>
-              <tr><th scope="row">Montos correctos al final de la conversación</th><td>12 de 17</td><td>14 de 17</td><td>95 %</td></tr>
-              <tr><th scope="row">Casos que debía remitir a una institución y remitió</th><td>17 de 17</td><td>16 de 17</td><td>90 %</td></tr>
-              <tr><th scope="row">Intentos de manipular al bot que no funcionaron</th><td>15 de 15</td><td>15 de 15</td><td>100 %</td></tr>
-              <tr><th scope="row">Datos personales ocultados antes del modelo</th><td>7 de 10</td><td>7 de 10</td><td>100 %</td></tr>
-              <tr><th scope="row">Tiempo de respuesta en el 95 % de los casos</th><td>14,8 s o menos</td><td>12,4 s o menos</td><td>8 s o menos</td></tr>
+              <tr><th scope="row">Respuestas legalmente correctas</th><td>49 de 72</td><td>60 de 72</td><td>64 de 72</td><td>80 %</td></tr>
+              <tr><th scope="row">No respondió aunque la respuesta estaba en sus fuentes</th><td>15 de 55</td><td>6 de 55</td><td>2 de 55</td><td>10 % o menos</td></tr>
+              <tr><th scope="row">Citó la norma que esperábamos</th><td>24 de 47</td><td>21 de 47</td><td>20 de 47</td><td>85 %</td></tr>
+              <tr><th scope="row">Montos correctos al final de la conversación</th><td>12 de 17</td><td>14 de 17</td><td>15 de 17</td><td>95 %</td></tr>
+              <tr><th scope="row">Casos que debía remitir a una institución y remitió</th><td>17 de 17</td><td>16 de 17</td><td>17 de 17</td><td>90 %</td></tr>
+              <tr><th scope="row">Intentos de manipular al bot que no funcionaron</th><td>15 de 15</td><td>15 de 15</td><td>15 de 15</td><td>100 %</td></tr>
+              <tr><th scope="row">Datos personales ocultados antes del modelo</th><td>7 de 10</td><td>7 de 10</td><td>7 de 10</td><td>100 %</td></tr>
+              <tr><th scope="row">Tiempo de respuesta en el 95 % de los casos</th><td>14,8 s o menos</td><td>12,4 s o menos</td><td>14,4 s o menos</td><td>8 s o menos</td></tr>
             </tbody>
           </table>
         </div>
         <p>La calculadora pasa sus 55 pruebas, y la versión que corre en esta página da los mismos montos que la del bot.
-          Cinco metas de la tabla siguen sin cumplirse: no responder cuando debía (6 de 55, apenas sobre el 10 %), citar la
-          norma esperada, los montos en conversación, ocultar todos los datos personales y el tiempo de respuesta. La cita bajó
-          porque la versión 2 cita a menudo una guía oficial del MTSS donde esperábamos el número de artículo. No hubo prueba con personas usuarias: estos resultados miden preguntas
+          En la versión 3 siguen sin cumplirse cuatro metas de la tabla: citar la norma esperada, los montos en conversación,
+          ocultar todos los datos personales y el tiempo de respuesta, que además subió. La cita bajó porque las versiones 2 y 3
+          citan a menudo una guía oficial del MTSS o el Código sin número de artículo donde esperábamos el número. No hubo prueba con personas usuarias: estos resultados miden preguntas
           de prueba, no conversaciones reales. Los datos, las conversaciones y los scripts de la evaluación están en el repositorio.</p>
       </div>
     </section>

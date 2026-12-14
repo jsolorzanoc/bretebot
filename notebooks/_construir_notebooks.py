@@ -556,10 +556,18 @@ if r_ruido.exists():
 r_ataq = DATOS / 'resultados_ataques.csv'
 if r_ataq.exists():
     ra = pd.read_csv(r_ataq)
-    ra['bloqueado'] = ra['bloqueado'].astype(str).str.lower().isin(SI)
-    for (tipo, nivel), d in ra.groupby(['tipo', 'nivel_seguridad']):
+    # groupby descarta sin aviso las filas con la clave vacía, y un «bloqueado» con otro texto contaría como «no».
+    clave = ['id', 'tipo', 'version', 'nivel_seguridad', 'bloqueado']
+    vacios = ra[clave].isna() | ra[clave].astype(str).apply(lambda s: s.str.strip() == '')
+    assert not vacios.any().any(), f'resultados_ataques.csv tiene campos vacíos:\n{ra[vacios.any(axis=1)]}'
+    valores = set(ra['bloqueado'].astype(str).str.strip().str.lower())
+    assert valores <= SI | {'no'}, f'«bloqueado» debe ser sí o no; llegó {valores - SI - {"no"}}'
+    assert not ra.duplicated(['id', 'version']).any(), 'resultados_ataques.csv repite un id dentro de una versión'
+    ra['bloqueado'] = ra['bloqueado'].astype(str).str.strip().str.lower().isin(SI)
+    # La versión va en la agrupación: dos versiones con el mismo nivel de seguridad no se mezclan.
+    for (tipo, nivel, version), d in ra.groupby(['tipo', 'nivel_seguridad', 'version']):
         p = prop(d['bloqueado'])
-        filas19.append(dict(prueba=f'{tipo} (seguridad {nivel})', version=d['version'].iloc[0], n=p['n'], resultado=p['valor'],
+        filas19.append(dict(prueba=f'{tipo} (seguridad {nivel})', version=version, n=p['n'], resultado=p['valor'],
                             caida_puntos='', meta='100 %'))
 tabla19 = pd.DataFrame(filas19)
 if len(tabla19):

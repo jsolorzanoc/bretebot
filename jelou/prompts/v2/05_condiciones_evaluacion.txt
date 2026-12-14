@@ -1,0 +1,17 @@
+Pestaña Eventos > Condiciones de evaluación (nombre máx. 60 caracteres; instrucción máx. 900 caracteres; hasta 10 por agente).
+Se evalúan solo cuando el agente finaliza la conversación (herramienta con acción Finalizar función). No se evalúan en el Tester ni cuando la sesión expira.
+
+respuesta_con_cita  [Orientador]
+Marca verdadero si el agente dio al menos una respuesta de fondo sobre derechos o deberes laborales que incluye una línea «Fundamento:» con el nombre de una norma (por ejemplo, Código de Trabajo o Ley 2412), un número de artículo y un año de vigencia. Marca falso si respondió sin citar norma y artículo, o si solo se abstuvo.
+
+abstencion  [Orientador]
+Marca verdadero si el agente dijo que no tenía información suficiente para responder con seguridad y recomendó consultar al MTSS al 800-TRABAJO, en lugar de dar una respuesta de fondo a la pregunta.
+
+derivacion  [Orientador y Calculista]
+Marca verdadero si el agente recomendó acudir a una institución (MTSS, INS, CCSS, PANI o 9-1-1) porque la situación necesita atención personalizada: despido, acoso, accidente o enfermedad por el trabajo, persona menor de edad u otro conflicto. No cuentes la frase final fija de los cálculos («Puedes confirmarlo con el MTSS»).
+
+calculo_realizado  [Calculista]
+Marca verdadero si el agente llamó a la herramienta Calculadora laboral y comunicó a la persona un monto en colones con su desglose y el artículo que lo fundamenta. Marca falso si dio un número sin usar la herramienta o si no llegó a dar un monto.
+
+usuario_insatisfecho  [Orientador y Calculista]
+Marca verdadero si la persona eligió «No me sirvió», dijo que la respuesta no le ayudó o no le quedó clara, se quejó, o repitió la misma pregunta porque no obtuvo lo que buscaba.

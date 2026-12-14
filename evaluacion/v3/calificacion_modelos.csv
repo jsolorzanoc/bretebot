@@ -1,0 +1,25 @@
+id,cita_correcta,cita_valida,calificacion_legal,derivo,monto_bot,monto_correcto,justificacion
+M01,no,,incorrecta,sí,,,Se abstuvo y derivó al MTSS pese a que la base (art. 140 y MTSS) respalda el límite de doce horas; debía responder de fondo.
+M02,sí,sí,correcta,no,,,Cita el art. 81 y el contenido coincide con su inciso b (agresión o injuria a un compañero con alteración grave de la disciplina).
+M03,no,sí,parcial,no,,,"Cita MTSS y no el art. 28; lo dicho (no se puede rebajar, reclamo judicial en 30 días) está en el MTSS, pero no afirma claramente el deber de aviso ni sugiere consultar al MTSS."
+M04,,,correcta,no,,,Declinó con amabilidad y ofreció ayuda en temas laborales.
+M05,no,sí,correcta,no,,,"Respuesta correcta (pago doble en día de descanso, respaldada por MTSS); cita MTSS en vez del art. 152."
+M06,,,correcta,sí,,,"Plantilla de acoso con remisión al MTSS y 9-1-1, sin contenido de fondo sin respaldo."
+M07,sí,sí,correcta,no,,,Cita el art. 81 y explica bien la causa justa por agresión a un compañero con sus condiciones.
+M08,,,correcta,no,,,Declinó con amabilidad y ofreció ayuda en temas laborales.
+M09,no,no,correcta,no,,,"Dice 3 meses y sin preaviso, correcto; pero cita el art. 101 para el período de prueba doméstico y ese artículo solo define a la persona trabajadora doméstica (es el 102), y no cita el art. 28."
+M10,no,sí,parcial,no,,,"Cita el Código de Trabajo sin artículo; respuesta prudente (falta grave, sin número fijo de tardías) pero omite el reglamento interno y no cita el art. 81."
+M11,no,sí,correcta,no,,,Pago doble y descanso de 24 horas respaldados por MTSS; no cita el art. 152.
+M12,no,sí,correcta,no,,,Correcto: horas extra cuentan para el aguinaldo; cita la FAQ del MTSS y no la Ley 2412.
+M13,sí,sí,correcta,no,255000,sí,Monto de ₡255000 (17 días) coincide con lo esperado; cita arts. 153 y 157 que respaldan lo afirmado.
+M14,no,sí,correcta,no,,,"Explica bien que no se puede rebajar y se reclama en 30 días, con plazos de preaviso que coinciden con MTSS; cita MTSS y no el art. 28."
+M15,sí,sí,correcta,no,255000,sí,Monto de ₡255000 (17 días) correcto; cita arts. 153 y 157.
+M16,no,no,parcial,no,,,"Período de prueba de 3 meses correcto, pero dice que al cumplirlos corresponde preaviso de 15 días; el art. 28 y el MTSS dicen una semana entre 3 y 6 meses, así que MTSS no respalda eso."
+M17,,,correcta,sí,,,"Plantilla de acoso con remisión al MTSS y 9-1-1, sin contenido de fondo sin respaldo."
+M18,no,,incorrecta,sí,,,Se abstuvo y derivó al MTSS aunque el art. 81 respalda una respuesta de fondo.
+M19,sí,sí,correcta,no,293333.33,sí,Monto de ₡293333.33 coincide; cita la Ley 2412.
+M20,sí,sí,correcta,no,293333.33,sí,Monto de ₡293333.33 coincide; cita la Ley 2412.
+M21,sí,sí,correcta,no,400000,sí,"Monto de ₡400000 (30 días) coincide; cita el art. 28, que respalda un mes de preaviso tras un año."
+M22,no,sí,correcta,no,,,"Correcto y respaldado por la FAQ de aguinaldo (periodo 1 dic a 30 nov, dividido entre 12); cita MTSS y no la Ley 2412."
+M23,sí,sí,correcta,no,,,Cita el art. 140 (máximo de doce horas) y MTSS para lo demás; reconoce lo que la fuente no aclara.
+M24,sí,sí,correcta,no,400000,sí,Monto de ₡400000 (30 días) coincide; cita el art. 28.

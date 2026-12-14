@@ -1,9 +1,12 @@
-# Evidencia: python evaluacion/verificar_solapamiento.py · 2026-11-06 22:22 · Python 3.13.18
-Ejemplos del Clasificador: 14 · frases comparadas: 332 · umbral: 0.6
+# Evidencia: python evaluacion/verificar_solapamiento.py · 2026-12-14 08:23 · Python 3.13.15
+Ejemplos del Clasificador: 17 · frases comparadas: 332 · umbral: 0.6
 OK   0.53 | es legal que me paguen en efectivo y sin colilla? || intenciones DER04: es legal que me pongan 10 horas diarias?
 OK   0.51 | en la soda me dan solo 15 minutos para almorzar, es legal? || intenciones SEN09: no me dan turnos porque soy nicaraguense, es legal?
+OK   0.57 | cual es el recargo si me toca trabajar un feriado || intenciones DER04: cual es la jornada maxima de trabajo de dia
 OK   0.49 | si quiero renunciar tengo q avisar con tiempo? || banco P002: si renuncio antes del año me pagan las vacaciones?
 OK   0.53 | debo devolver el uniforme cuando me vaya? || intenciones DEB11: debo justificar cuando falto
+OK   0.57 | si me duermo en el turno de noche que me puede pasar || intenciones DER06: cuanto es lo minimo que me pueden pagar por mes
+OK   0.50 | la comida que sobra en la cocina me la llevo o es prohibido? || banco P018: me tienen que asegurar en la caja desde el primer dia?
 OK   0.56 | me sale el aguinaldo con 4 meses de 380 mil? cuanto seria || intenciones CAL01: calculame el aguinaldo con un salario de ₡400.000
 OK   0.54 | cuanto me corresponde de preaviso con 7 meses y 390 mil si me despiden || intenciones CAL04: calcula el preaviso de 8 meses con 350 mil
 OK   0.50 | me liquidaron por recorte de personal, tengo 4 años y cobro 520 mil, cuanto me toca || intenciones CAL03: me despidieron despues de 2 años, cuanto me toca de cesantia
@@ -23,4 +26,4 @@ Banco: 30 de desarrollo y 72 de prueba. Pares más parecidos (revisión manual):
   0.68 | P057 8 meses trabajando (1 de enero al 31 de agosto de 2026), salario 360 mil, despido sin aviso, cuanto es el preaviso || P064 trabaje 9 meses (1 ene al 30 set 2026), salario 330 mil, despido sin causa, cuanta cesantia
   0.67 | P041 me pueden despedir por llegar tarde muchas veces? || P033 me pueden despedir por faltar sin permiso?
 
-Resultado: 14 de 14 ejemplos bajo el umbral
+Resultado: 17 de 17 ejemplos bajo el umbral

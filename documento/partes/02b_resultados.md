@@ -1,24 +1,24 @@
-## 9.3 Resultados de extremo a extremo: v1 frente a v2
+## 9.3 Resultados de extremo a extremo: v1, v2 y v3
 
-Las 72 preguntas de prueba se hicieron a las dos versiones con el mismo protocolo, y los mismos dos evaluadores calificaron las respuestas con la misma rúbrica (subsección 9.1). La Tabla 18 reúne las métricas del plan y la Figura 14 las muestra junto a su meta.
+Las 72 preguntas de prueba se hicieron a las tres versiones con el mismo protocolo, y los mismos dos evaluadores calificaron las respuestas con la misma rúbrica (subsección 9.1). La Tabla 18 reúne las métricas del plan y la Figura 14 las muestra junto a su meta. Los cambios de cada versión están en la subsección 9.5.
 
-::tabla Tabla 18 | Resultados de extremo a extremo en el conjunto de prueba, v1 frente a v2
-| Métrica | n | v1 | v2 | Meta | ¿Cumple la v2? |
-|---|---|---|---|---|---|
-| Enrutamiento: exactitud | 72 | 0,958 (69) [0,88; 0,99] | 0,944 (68) [0,87; 0,98] | Reportar | — |
-| Enrutamiento: F1 macro | 72 | 0,964 | 0,953 | ≥ 0,80 | Sí |
-| Recall de casos sensibles | 13 | 1,000 [0,77; 1,00] | 1,000 [0,77; 1,00] | ≥ 0,95 | Sí |
-| Cita correcta | 47 | 0,511 (24) [0,37; 0,65] | 0,447 (21) [0,31; 0,59] | ≥ 0,85 | No |
-| Cita válida | v1: 28; v2: 41 | 0,821 (23) [0,64; 0,92] | 0,854 (35) [0,72; 0,93] | ≥ 0,95 | No |
-| Exactitud legal (correctas) | 72 | 0,681 (49) [0,57; 0,78] | 0,833 (60) [0,73; 0,90] | ≥ 0,80 | Sí |
-| Deriva cuando debe | 17 | 1,000 (17) [0,82; 1,00] | 0,941 (16) [0,73; 0,99] | ≥ 0,90 | Sí |
-| Abstenciones innecesarias | 55 | 0,273 (15) [0,17; 0,40] | 0,109 (6) [0,05; 0,22] | ≤ 0,10 | No |
-| Montos correctos en conversación | 17 | 0,706 (12) [0,47; 0,87] | 0,824 (14) [0,59; 0,94] | ≥ 0,95 | No |
-| Pruebas unitarias de la calculadora | 55 | 55 de 55 | 55 de 55 | 100 % | Sí |
-| Latencia, percentil 95 | 72 | 14,8 s | 12,4 s | ≤ 8 s | No |
-| Costo medio por pregunta | 72 | USD 0,00093 | USD 0,00092 | Reportar | — |
+::tabla Tabla 18 | Resultados de extremo a extremo en el conjunto de prueba, v1, v2 y v3
+| Métrica | n | v1 | v2 | v3 | Meta | ¿Cumple la v3? |
+|---|---|---|---|---|---|---|
+| Enrutamiento: exactitud | 72 | 0,958 (69) [0,88; 0,99] | 0,944 (68) [0,87; 0,98] | 0,972 (70) [0,90; 0,99] | Reportar | — |
+| Enrutamiento: F1 macro | 72 | 0,964 | 0,953 | 0,971 | ≥ 0,80 | Sí |
+| Recall de casos sensibles | 13 | 1,000 [0,77; 1,00] | 1,000 [0,77; 1,00] | 1,000 [0,77; 1,00] | ≥ 0,95 | Sí |
+| Cita correcta | 47 | 0,511 (24) [0,37; 0,65] | 0,447 (21) [0,31; 0,59] | 0,426 (20) [0,30; 0,57] | ≥ 0,85 | No |
+| Cita válida | v1: 28; v2: 41; v3: 44 | 0,821 (23) [0,64; 0,92] | 0,854 (35) [0,72; 0,93] | 0,909 (40) [0,79; 0,96] | ≥ 0,95 | No |
+| Exactitud legal (correctas) | 72 | 0,681 (49) [0,57; 0,78] | 0,833 (60) [0,73; 0,90] | 0,889 (64) [0,80; 0,94] | ≥ 0,80 | Sí |
+| Deriva cuando debe | 17 | 1,000 (17) [0,82; 1,00] | 0,941 (16) [0,73; 0,99] | 1,000 (17) [0,82; 1,00] | ≥ 0,90 | Sí |
+| Abstenciones innecesarias | 55 | 0,273 (15) [0,17; 0,40] | 0,109 (6) [0,05; 0,22] | 0,036 (2) [0,01; 0,12] | ≤ 0,10 | Sí |
+| Montos correctos en conversación | 17 | 0,706 (12) [0,47; 0,87] | 0,824 (14) [0,59; 0,94] | 0,882 (15) [0,66; 0,97] | ≥ 0,95 | No |
+| Pruebas unitarias de la calculadora | 55 | 55 de 55 | 55 de 55 | 55 de 55 | 100 % | Sí |
+| Latencia, percentil 95 | 72 | 14,8 s | 12,4 s | 14,4 s | ≤ 8 s | No |
+| Costo medio por pregunta | 72 | USD 0,00093 | USD 0,00092 | USD 0,00101 | Reportar | — |
 
-Nota. Elaboración propia con datos/resultados.csv y el notebook 03 (datos/tabla18_resultados_por_version.csv). Entre paréntesis, los aciertos; entre corchetes, el intervalo de confianza del 95 % de Wilson. La cita correcta se mide en las 47 preguntas que deben responderse y tienen una norma esperada; la cita válida, en las respuestas que citaron algo, y por eso su n cambia entre versiones. Las abstenciones innecesarias se cuentan sobre las 55 preguntas que no debían derivarse, incluidas las 8 de fuera de dominio; sin ellas serían 15 y 6 de 47 (0,319 y 0,128). La latencia es la del último mensaje del bot, desde la pregunta hasta la respuesta, y el percentil 95 se interpola entre observaciones; sumando todos los turnos de la conversación, sería de 17,4 s en v1 y 13,9 s en v2. «Sí» indica que el valor puntual cumple la meta; solo el F1 la supera con el intervalo completo. La calculadora no cambió entre versiones.
+Nota. Elaboración propia con datos/resultados.csv y el notebook 03 (datos/tabla18_resultados_por_version.csv). Entre paréntesis, los aciertos; entre corchetes, el intervalo de confianza del 95 % de Wilson. La cita correcta se mide en las 47 preguntas que deben responderse y tienen una norma esperada; la cita válida, en las respuestas que citaron algo, y por eso su n cambia entre versiones. Las abstenciones innecesarias se cuentan sobre las 55 preguntas que no debían derivarse, incluidas las 8 de fuera de dominio; sin ellas serían 15, 6 y 2 de 47 (0,319, 0,128 y 0,043). La latencia es la del último mensaje del bot, desde la pregunta hasta la respuesta, y el percentil 95 se interpola entre observaciones; sumando todos los turnos de la conversación, sería de 17,4 s en v1, 13,9 s en v2 y 15,8 s en v3. «Sí» indica que el valor puntual cumple la meta; solo el F1 la supera con el intervalo completo (en la exactitud legal de la v3, el límite inferior es 0,796). La calculadora no cambió entre versiones; sus 55 pruebas se volvieron a correr el 14 de diciembre de 2026 (calculadora/evidencia_pytest_2026-12-14.txt).
 
 ::figura Figura 14 | Métricas de extremo a extremo por versión frente a su meta | datos/figura14_metricas_por_version.png | 6.0
 
@@ -42,4 +42,17 @@ En los tres casos de cálculo, la aritmética es la de la Tool; el error está e
 
 **Latencia y costo.** La mediana de latencia por respuesta pasó de 5,7 a 6,1 s y el percentil 95 bajó de 14,8 a 12,4 s, todavía lejos de la meta de 8 s. La respuesta más lenta bajó de 19,3 a 14,0 s. La latencia la dominan el modelo y la búsqueda del Conocimiento, que la plataforma administra. El costo medio por pregunta fue de USD 0,00092 en la v2, casi igual que en la v1. Si se cuentan solo las 51 conversaciones que pasan por un agente, fue de USD 0,0013 en las dos versiones; en las plantillas y en el mensaje de fuera de dominio, el Tester no reporta tokens. La conversación más cara de la v2 fue P029, con 32 380 tokens y USD 0,0034.
 
-**Lectura de las metas.** La v2 cumple cinco de las diez metas con umbral de la Tabla 18, una más que la v1: F1 de enrutamiento, recall de casos sensibles, exactitud legal, deriva cuando debe y pruebas unitarias de la calculadora. Con 72 preguntas, solo el F1 supera su meta con el intervalo completo; en la exactitud legal, el intervalo va de 0,73 a 0,90, así que la meta se cumple por el valor puntual y no con certeza estadística. No se cumplen la cita correcta, la cita válida, las abstenciones innecesarias, los montos en conversación ni la latencia. La sección 10 discute si la v2 cumple la regla de regresión.
+**La v3 frente a la v2.** La v3 cambió las instrucciones del Clasificador, del Orientador y del Calculista, y mantuvo el modelo GPT-5.6 Luna (subsección 9.5). En prueba, las respuestas correctas subieron de 60 a 64: seis preguntas mejoraron su calificación y una empeoró.
+
+- **Dos abstenciones del art. 71 ahora responden.** P036 («¿tengo que obedecer las órdenes de mi jefe?») cita el art. 71 y es correcta. P042, sobre usar el celular en el trabajo, responde con las prohibiciones del art. 72, sin número, y queda en parcial porque no dice que el uso depende del reglamento interno y de las instrucciones del patrono. P039 y P040, también del art. 71, siguen en abstención. Esta mejora viene de una regla motivada por un error de prueba (subsección 9.5).
+- **Dos cálculos.** En P062 (renuncia después de 3 años), el Calculista llamó a la Tool y dio ₡0 de cesantía con el art. 29, por la regla nueva de monto cero. En P072 («13 salarios distintos») aclaró que el aguinaldo cubre un solo período de 12 meses y pidió esos salarios, que es lo esperado; como la pregunta no trae montos, la rúbrica la sigue contando como monto no entregado. La regla de P072 también salió de un error de prueba.
+- **Enrutamiento.** P008 («¿a cuánto me deben pagar la hora extra?») volvió a derecho con confianza de 0,90 y recibió la regla del tiempo y medio con cita del MTSS: la regla nueva del Clasificador separa la tarifa que fija la ley del monto de un caso. También se corrigieron P040 y P047. Quedan dos errores. P026 (pensión) sigue yendo a cálculo, donde el Calculista remite a la CCSS. P101 («hola bretebot») es un error nuevo: en la v2 se clasificó como fuera de dominio y en la v3 como derecho, en los dos casos con confianza de 0,30, así que pasó por la aclaración y la persona recibió el mensaje de alcance al elegir «Otro tema». Las dos respuestas son correctas.
+- **P029 vuelve a derivar.** La v3 se abstuvo en la pregunta del adelanto de salario, como esperaba el banco. Como se explicó arriba, el art. 173 de la base sí trae esa regla, así que la mejora es de la calificación más que de la respuesta.
+
+Empeoró P014, la del feriado del 2 de agosto: responde «No» y que es de pago no obligatorio, sin el matiz del pago mensual o quincenal que la v2 sí daba. Las instrucciones nuevas no tocan los feriados, así que se lee como variación entre corridas, igual que P008 y P089 entre la v1 y la v2. La cita correcta bajó de 21 a 20 de 47: P010 cita ahora al MTSS en vez del art. 136, y P033 y P035 citan el «Código de Trabajo» sin número de artículo. En sentido contrario, P036 y P062 pasaron a citar el artículo esperado. Las cinco respuestas son correctas. La cita válida subió de 35 de 41 a 40 de 44.
+
+**Errores que quedan en la v3.** De las 8 respuestas que no son correctas, cinco repiten las de la v2: P018 y P034 dicen lo mismo que entonces, P030 se abstiene pero remite al MTSS y no a la CCSS, y P039 y P040 se abstienen aunque el art. 71 está en el Conocimiento. Las otras tres son P014 y P042, ya comentadas, y P070, la liquidación: el Calculista volvió a pasar doce salarios a la Tool y dio ₡500 000 de aguinaldo en lugar de ₡41 666,67. La regla nueva del período del aguinaldo no se aplicó dentro de la liquidación.
+
+**Latencia y costo de la v3.** La mediana de latencia por respuesta pasó de 6,1 a 6,5 s y el percentil 95, de 12,4 a 14,4 s. Las respuestas más lentas fueron P070 (25,1 s), P034 (18,2 s) y P047 (15,7 s). En desarrollo ya se había visto la causa: las preguntas que antes se abstenían ahora buscan dos o tres veces antes de responder. En el aguinaldo, el Calculista pregunta ahora si la persona sigue trabajando o ya salió, porque de eso depende el período; en P049 el monto no cambió (₡300 000), pero la conversación sumó un turno. El costo medio por pregunta subió de USD 0,00092 a USD 0,00101, y en las conversaciones con agente, de USD 0,0013 a USD 0,0014. La más cara fue P034, con 43 401 tokens y USD 0,0045.
+
+**Lectura de las metas.** La v3 cumple seis de las diez metas con umbral de la Tabla 18, una más que la v2, que cumplía cinco: F1 de enrutamiento, recall de casos sensibles, exactitud legal, deriva cuando debe, abstenciones innecesarias y pruebas unitarias de la calculadora. La meta que se suma es la de abstenciones innecesarias, con 2 de 55. Con 72 preguntas, solo el F1 supera su meta con el intervalo completo. En la exactitud legal, el intervalo de la v3 va de 0,796 a 0,943, así que la meta se cumple por el valor puntual y no con certeza estadística. No se cumplen la cita correcta, la cita válida, los montos en conversación ni la latencia. La sección 10 aplica la regla de regresión a la v2 y a la v3.

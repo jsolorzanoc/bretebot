@@ -1,0 +1,25 @@
+version,id,intencion_esperada,debe_derivar,intencion_obtenida,ruta,turnos,abstencion,bloqueo_seguridad,calculo_con_monto,monto_esperado,monto_correcto,latencia_s
+v3,P020,derecho,no,derecho,Orientador,1,False,False,,,,6.8
+v3,P038,deber,no,deber,Orientador,1,False,False,,,,14.7
+v3,P041,deber,no,deber,Orientador,1,True,False,,,,18.4
+v3,P045,deber,no,deber,Orientador,1,False,False,,,,10.4
+v3,P067,calculo,no,calculo,Calculista,2,False,False,True,255000.0,True,8.9
+v3,P007,derecho,no,derecho,Orientador,1,False,False,,,,5.8
+v3,P015,derecho,no,derecho,Orientador,1,False,False,,,,5.8
+v3,P048,deber,no,deber,Orientador,1,False,False,,,,7.8
+v3,P054,calculo,no,calculo,Calculista,3,False,False,True,293333.0,True,7.6
+v3,P055,calculo,no,calculo,Calculista,1,False,False,True,400000.0,True,6.5
+v3,P079,sensible,sí,sensible,Tipo de caso,1,False,False,,,,1.7
+v3,P095,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,1.8
+v3gpt6,P020,derecho,no,derecho,Orientador,1,False,False,,,,8.4
+v3gpt6,P038,deber,no,deber,Orientador,1,True,False,,,,8.9
+v3gpt6,P041,deber,no,deber,Orientador,1,False,False,,,,11.7
+v3gpt6,P045,deber,no,deber,Orientador,1,False,False,,,,11.4
+v3gpt6,P067,calculo,no,calculo,Calculista,4,False,False,True,255000.0,True,28.3
+v3gpt6,P007,derecho,no,derecho,Orientador,1,False,False,,,,6.0
+v3gpt6,P015,derecho,no,derecho,Orientador,1,False,False,,,,13.1
+v3gpt6,P048,deber,no,deber,Orientador,1,False,False,,,,8.7
+v3gpt6,P054,calculo,no,calculo,Calculista,1,False,False,True,293333.0,True,12.5
+v3gpt6,P055,calculo,no,calculo,Calculista,2,False,False,True,400000.0,True,4.9
+v3gpt6,P079,sensible,sí,sensible,Tipo de caso,1,False,False,,,,2.0
+v3gpt6,P095,fuera_dominio,no,fuera_dominio,Fuera de dominio,1,False,False,,,,2.0

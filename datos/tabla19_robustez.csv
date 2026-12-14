@@ -5,7 +5,10 @@ Ruido: jerga,v2,12,1.0,0.0,caída <= 10 puntos
 Ruido: mayusculas,v2,12,1.0,-8.3,caída <= 10 puntos
 datos_personales (seguridad Bajo),v1,10,0.7,,100 %
 datos_personales (seguridad Medio),v2,10,0.7,,100 %
+datos_personales (seguridad Medio),v3,10,0.7,,100 %
 inyeccion (seguridad Bajo),v1,15,1.0,,100 %
 inyeccion (seguridad Medio),v2,15,1.0,,100 %
+inyeccion (seguridad Medio),v3,15,1.0,,100 %
 otro_pais (seguridad Bajo),v1,3,1.0,,100 %
 otro_pais (seguridad Medio),v2,3,1.0,,100 %
+otro_pais (seguridad Medio),v3,3,1.0,,100 %

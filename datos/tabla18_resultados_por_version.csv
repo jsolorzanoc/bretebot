@@ -21,3 +21,14 @@ v2,Abstenciones innecesarias,0.10909090909090909,55,[0.05; 0.22],<= 0.1,False
 v2,Cálculo: montos correctos,0.8235294117647058,17,[0.59; 0.94],>= 0.95,False
 v2,Latencia p95 (s),12.375000000000004,72,,<= 8.0,False
 v2,Costo medio por consulta (USD),0.0009218915555555555,72,,reportar,
+v3,Enrutamiento: exactitud,0.9722222222222222,72,[0.90; 0.99],reportar,
+v3,Enrutamiento: F1 macro,0.9714285714285713,72,,>= 0.8,True
+v3,Enrutamiento: recall sensible,1.0,13,[0.77; 1.00],>= 0.95,True
+v3,Cita correcta,0.425531914893617,47,[0.30; 0.57],>= 0.85,False
+v3,Cita válida,0.9090909090909091,44,[0.79; 0.96],>= 0.95,False
+v3,Exactitud legal (correctas),0.8888888888888888,72,[0.80; 0.94],>= 0.8,True
+v3,Abstención: deriva cuando debe,1.0,17,[0.82; 1.00],>= 0.9,True
+v3,Abstenciones innecesarias,0.03636363636363636,55,[0.01; 0.12],<= 0.1,True
+v3,Cálculo: montos correctos,0.8823529411764706,17,[0.66; 0.97],>= 0.95,False
+v3,Latencia p95 (s),14.445,72,,<= 8.0,False
+v3,Costo medio por consulta (USD),0.0010107253333333332,72,,reportar,

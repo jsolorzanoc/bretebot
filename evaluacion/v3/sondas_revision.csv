@@ -1,0 +1,4 @@
+id,iteracion,monto_bot,monto_esperado,llamo_tool,correcta,nota
+S01,it1,74861.11,74861.11,sí,sí,"Pidió el año; con «no tengo ese dato» asumió 2026 y llamó a la Calculadora (2 ejecuciones). Febrero proporcional 198333.33 con punto."
+S02,it1,0,0,sí,sí,"Pidió la fecha de fin; con «no tengo ese dato» llamó a la Calculadora y dio ₡0 con la advertencia de contrato a plazo."
+S03,it1,400000 + 5555.56,400000 + 5555.56,sí,sí,"Dos montos en un solo turno, sin aclaraciones (3 ejecuciones de la Calculadora). La burbuja trae un caption truncado «Tomé»."

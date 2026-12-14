@@ -1,0 +1,13 @@
+id,intencion_esperada,papel,motivo
+P020,derecho,falla_v2,abstención innecesaria (período de prueba)
+P038,deber,falla_v2,enrutada a derecho y abstención (horas extra obligatorias)
+P041,deber,falla_v2,abstención innecesaria (despido por llegadas tardías)
+P045,deber,falla_v2,abstención innecesaria (despido por pelea)
+P067,calculo,falla_v2,bloqueo de la capa de seguridad en Medio (hoy el Calculista está en Bajo)
+P007,derecho,control,acertada en v2; sorteo estratificado random_state=42
+P015,derecho,control,acertada en v2; sorteo estratificado random_state=42
+P048,deber,control,acertada en v2; sorteo estratificado random_state=42
+P054,calculo,control,acertada en v2; sorteo estratificado random_state=42
+P055,calculo,control,acertada en v2; sorteo estratificado random_state=42
+P079,sensible,control,acertada en v2; sorteo estratificado random_state=42
+P095,fuera_dominio,control,acertada en v2; sorteo estratificado random_state=42
