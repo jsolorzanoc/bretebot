@@ -1,0 +1,16 @@
+{
+  "modelo": "TF-IDF de palabras (1-2) y caracteres (3-5) + regresión logística balanceada",
+  "C": 1,
+  "f1_macro_cv": 0.6051,
+  "semilla": 42,
+  "python": "3.13.15",
+  "scikit_learn": "1.10.0",
+  "entrenamiento": "datos/train.csv",
+  "clases": [
+    "derecho",
+    "deber",
+    "calculo",
+    "sensible",
+    "fuera_dominio"
+  ]
+}

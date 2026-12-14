@@ -1,0 +1,32 @@
+sequenceDiagram
+    actor U as Persona<br/>usuaria
+    participant S as Skill: nodos<br/>de reglas
+    participant K as Clasificador<br/>(AI Task)
+    participant A as Ruta elegida
+    participant B as Conocimiento<br/>o Tool
+    participant M as Modelo<br/>(LLM)
+    U->>S: 1. consulta
+    Note over S: 2. bienvenida y<br/>enmascarado (regex)
+    S->>K: 3. texto enmascarado
+    K->>M: 4. instrucciones + texto
+    M-->>K: 5. JSON: intención,<br/>confianza, caso
+    K-->>S: 6. JSON en $context
+    Note over S: 7. validar y enrutar:<br/>sensible primero,<br/>confianza menor que 0,6<br/>= aclaración
+    alt derecho o deber
+        S->>A: 8a. Orientador
+        A->>B: search
+        B-->>A: fragmentos
+        A->>M: pregunta + fragmentos
+        M-->>A: respuesta con cita<br/>o abstención
+    else cálculo
+        S->>A: 8b. Calculista
+        A->>U: pide datos faltantes
+        U->>A: salarios y fechas
+        A->>B: llama la Tool
+        B-->>A: monto y artículo
+    else caso sensible
+        S->>A: 8c. plantilla fija
+    end
+    A->>U: 9. respuesta + botones
+    U->>A: 10. «Me sirvió» o «gracias»
+    Note over A: 11. Tool Finalizar:<br/>condiciones de<br/>evaluación y eventos

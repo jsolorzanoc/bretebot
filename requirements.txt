@@ -1,0 +1,9 @@
+# Paquetes para las pruebas locales y los notebooks (probados con Python 3.13).
+# En Colab ya vienen casi todos; el notebook 01 instala pymupdf y beautifulsoup4.
+pytest
+pandas
+numpy
+scikit-learn
+matplotlib
+pymupdf
+beautifulsoup4

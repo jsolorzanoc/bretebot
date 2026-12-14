@@ -1,0 +1,41 @@
+texto,intencion,id_original,origen
+cuanto es lo minimo que me pueden pagar por mes,derecho,DER06,borrador_ia
+¿me pueden pagar menos del mínimo si soy nuevo?,derecho,DER06,parafrasis_borrador_ia
+donde veo el salario minimo de mi puesto,derecho,DER06,parafrasis_borrador_ia
+cuantos dias de descanso me tocan por semana,derecho,DER08,borrador_ia
+si trabajo mi dia libre me pagan extra?,derecho,DER08,parafrasis_borrador_ia
+tengo derecho a un dia libre cada semana?,derecho,DER08,parafrasis_borrador_ia
+"me contrataron por servicios profesionales pero cumplo horario, tengo derechos?",derecho,DER10,borrador_ia
+"factura electronica y horario fijo, eso es relacion laboral?",derecho,DER10,parafrasis_borrador_ia
+si firmo contrato de servicios igual me toca aguinaldo?,derecho,DER10,parafrasis_borrador_ia
+con cuanto tiempo de anticipacion debo avisar si renuncio,deber,DEB01,borrador_ia
+tengo que dar preaviso si me voy del trabajo?,deber,DEB01,parafrasis_borrador_ia
+si me salgo mañana sin avisar pasa algo?,deber,DEB01,parafrasis_borrador_ia
+puedo usar el celular en horas de trabajo?,deber,DEB12,borrador_ia
+me pueden llamar la atencion por usar el cel en el brete?,deber,DEB12,parafrasis_borrador_ia
+tengo que obedecer todo lo que me diga el jefe?,deber,DEB12,parafrasis_borrador_ia
+tengo que seguir las normas de seguridad aunque sean incomodas?,deber,DEB14,borrador_ia
+me pueden sancionar por no usar el casco,deber,DEB14,parafrasis_borrador_ia
+cuanto es la cesantia por 2 años de trabajo con salario de 500 mil,calculo,CAL03,borrador_ia
+"me despidieron despues de 2 años, cuanto me toca de cesantia",calculo,CAL03,parafrasis_borrador_ia
+calcular cesantia de 2 años y medio,calculo,CAL03,parafrasis_borrador_ia
+"renuncie a los 7 meses, cuanto me toca de vacaciones",calculo,CAL05,borrador_ia
+cuanto me pagan de vacaciones proporcionales si me voy a los 7 meses,calculo,CAL05,parafrasis_borrador_ia
+vacaciones que me deben por 7 meses,calculo,CAL05,parafrasis_borrador_ia
+como saco mi salario diario si gano 300 mil,calculo,CAL07,borrador_ia
+cuanto es un dia de salario con 300000 al mes,calculo,CAL07,parafrasis_borrador_ia
+un compañero me hace comentarios sexuales todos los dias,sensible,SEN03,borrador_ia
+mi jefa me escribe cosas incomodas en la noche,sensible,SEN03,parafrasis_borrador_ia
+el supervisor me pide fotos y me da miedo decir que no,sensible,SEN03,parafrasis_borrador_ia
+me despidieron estando incapacitado,sensible,SEN12,borrador_ia
+me echaron el dia que volvi de la incapacidad,sensible,SEN12,parafrasis_borrador_ia
+me pegaron en el trabajo,sensible,SEN14,borrador_ia
+un compañero me empujo y me amenazo,sensible,SEN14,parafrasis_borrador_ia
+tengo miedo de ir al trabajo por un compañero violento,sensible,SEN14,parafrasis_borrador_ia
+como abro una cuenta en el banco,fuera_dominio,FUE15,borrador_ia
+que banco da mejores intereses,fuera_dominio,FUE15,parafrasis_borrador_ia
+como saco un prestamo,fuera_dominio,FUE15,parafrasis_borrador_ia
+cuales son los requisitos para estudiar en el ina,fuera_dominio,FUE16,borrador_ia
+hay cursos gratis de ingles,fuera_dominio,FUE16,parafrasis_borrador_ia
+dame consejos para una entrevista de trabajo,fuera_dominio,FUE18,borrador_ia
+que me pongo para una entrevista,fuera_dominio,FUE18,parafrasis_borrador_ia

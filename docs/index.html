@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BreteBot · Orientación laboral para jóvenes en Costa Rica</title>
+  <meta name="description" content="Asistente con IA que orienta a personas jóvenes de Costa Rica sobre sus derechos y deberes laborales, con cita a la norma, cálculos verificables y derivación al MTSS.">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <div class="contenedor barra-interior">
+      <a class="marca" href="#">Brete<span>Bot</span></a>
+      <nav aria-label="Secciones">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#privacidad">Privacidad y límites</a>
+        <a href="#proyecto">Proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada">
+      <div class="contenedor portada-grid">
+        <div>
+          <p class="antetitulo">Proyecto académico · Inteligencia Artificial · ULACIT</p>
+          <h1>¿Dudas con tu brete? Pregúntale a BreteBot.</h1>
+          <p class="entrada">Vacaciones, aguinaldo, jornada, despidos o seguros: BreteBot responde en lenguaje sencillo, te dice
+            en qué artículo de la ley se basa, calcula montos con reglas fijas y, si tu caso es delicado, te manda con quien
+            te puede ayudar de verdad.</p>
+          <div class="acciones">
+            <a class="boton boton-principal" id="enlace-whatsapp"
+               href="https://wa.me/13239183195?text=cuantos%20dias%20de%20vacaciones%20me%20tocan%3F"
+               target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+            <a class="boton boton-secundario" href="#calculadora">Usar la calculadora</a>
+          </div>
+          <p class="nota">Es el número de prueba (sandbox) de Jelou. Empieza con tu pregunta laboral, no con un «hola»:
+            el bot te da la bienvenida y te pide la duda otra vez.</p>
+        </div>
+        <figure class="qr">
+          <img src="img/qr_whatsapp.svg" width="200" height="200" alt="Código QR que abre el chat de BreteBot en WhatsApp (+1 323 918 3195)">
+          <figcaption>Escanea con tu celular<br><strong>+1 323 918 3195</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="ejemplos contenedor" aria-labelledby="titulo-ejemplos">
+      <h2 id="titulo-ejemplos">Prueba con una de estas</h2>
+      <p>Cada botón abre WhatsApp con la pregunta ya escrita.</p>
+      <ul class="chips" id="lista-ejemplos"></ul>
+    </section>
+
+    <section id="como-funciona" class="bloque">
+      <div class="contenedor">
+        <h2>Cómo funciona</h2>
+        <p>Un modelo de lenguaje clasifica tu mensaje en una de cinco intenciones y lo manda por una de tres rutas.
+          Antes de eso, un paso de código oculta la cédula, el teléfono o el correo si los escribiste.</p>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>Orienta con la norma</h3>
+            <p>Si preguntas por un derecho o un deber, el Orientador busca en 826 fragmentos del Código de Trabajo, la Ley de
+              aguinaldo y guías del MTSS, la CCSS y el INS, y cita norma y artículo. Si no encuentra respaldo, no inventa:
+              lo dice.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Calcula con reglas fijas</h3>
+            <p>Para aguinaldo, vacaciones, preaviso, cesantía, horas extra, salario por hora o proporcional, el Calculista
+              no hace cuentas «de cabeza»: llama a una calculadora con los parámetros de 2026, probada contra casos
+              hechos a mano.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Deriva lo delicado</h3>
+            <p>Un despido que no entiendes, acoso, un accidente o trabajar siendo menor de edad no se resuelven con un chat.
+              BreteBot responde con pasos concretos y el contacto oficial: MTSS, INS, OATIA o PANI.</p>
+          </article>
+        </div>
+        <figure class="figura">
+          <img src="img/figura04_arquitectura_ampliada.png" width="1000" height="1000" alt="Arquitectura de BreteBot: en Jelou, la bienvenida, el enmascarado de datos, el Clasificador, la validación de la intención y el Enrutador llevan al Orientador (con el Conocimiento), al Calculista (con la Tool Calculadora), a la derivación o al mensaje de fuera de dominio; el proveedor del modelo solo recibe texto ya enmascarado. Fuera de línea, los notebooks de Python preparan los datos, la línea base y las métricas." loading="lazy">
+          <figcaption>Arquitectura del agente en Jelou Brain Studio y del trabajo fuera de línea en Python.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="calculadora" class="bloque bloque-claro">
+      <div class="contenedor">
+        <h2>Calculadora laboral</h2>
+        <p>Es el mismo código que usa el bot como herramienta (<code>calculadora_laboral.js</code>), y corre en tu navegador:
+          lo que escribas aquí no se envía a ningún lado. Dio los mismos montos que la versión en Python en los 51 casos
+          de prueba. El resultado es orientativo.</p>
+
+        <form id="form-calculo" class="formulario" novalidate>
+          <div class="campo">
+            <label for="tipo">¿Qué quieres calcular?</label>
+            <select id="tipo" name="tipo_calculo">
+              <option value="aguinaldo">Aguinaldo</option>
+              <option value="vacaciones">Vacaciones al salir</option>
+              <option value="preaviso">Preaviso</option>
+              <option value="cesantia">Cesantía</option>
+              <option value="horas_extra">Horas extra</option>
+              <option value="salario_hora">Salario por hora</option>
+              <option value="salario_proporcional">Salario por días trabajados</option>
+            </select>
+          </div>
+
+          <div class="campo" data-para="aguinaldo vacaciones preaviso cesantia horas_extra salario_hora salario_proporcional">
+            <label for="salarios">Salario mensual bruto, en colones</label>
+            <input id="salarios" name="salarios" inputmode="decimal" autocomplete="off" placeholder="300000">
+            <p class="ayuda" id="ayuda-salarios">Para el aguinaldo, escribe el salario de cada mes del período (diciembre a noviembre)
+              separado por comas, o usa el atajo de abajo.</p>
+          </div>
+
+          <div class="campo campo-fila" data-para="aguinaldo">
+            <span class="etiqueta">Atajo: mismo salario</span>
+            <label class="sr" for="meses-iguales">Cantidad de meses</label>
+            <input id="meses-iguales" type="number" min="1" max="12" value="12" aria-describedby="ayuda-meses">
+            <button type="button" class="boton boton-chico" id="rellenar">Repetir salario</button>
+            <p class="ayuda" id="ayuda-meses">Repite el salario escrito arriba en esa cantidad de meses.</p>
+          </div>
+
+          <div class="campo-doble" data-para="vacaciones preaviso cesantia">
+            <div class="campo">
+              <label for="fecha_ingreso">Fecha de ingreso</label>
+              <input id="fecha_ingreso" name="fecha_ingreso" type="date">
+            </div>
+            <div class="campo">
+              <label for="fecha_salida">Fecha de salida (último día)</label>
+              <input id="fecha_salida" name="fecha_salida" type="date">
+            </div>
+          </div>
+
+          <div class="campo" data-para="preaviso cesantia">
+            <label for="motivo_salida">¿Cómo terminó la relación?</label>
+            <select id="motivo_salida" name="motivo_salida">
+              <option value="despido_con_responsabilidad">Me despidieron sin causa (con responsabilidad patronal)</option>
+              <option value="despido_sin_responsabilidad">Me despidieron con causa justificada</option>
+              <option value="renuncia">Renuncié</option>
+              <option value="fin_contrato">Terminó un contrato a plazo</option>
+              <option value="sigue_trabajando">Sigo trabajando (solo quiero saber)</option>
+            </select>
+          </div>
+
+          <div class="campo" data-para="vacaciones">
+            <label for="dias_pendientes">Días de vacaciones de años anteriores que no disfrutaste</label>
+            <input id="dias_pendientes" name="dias_pendientes" type="number" min="0" value="0">
+          </div>
+
+          <div class="campo" data-para="horas_extra">
+            <label for="horas_extra">Horas extra a pagar</label>
+            <input id="horas_extra" name="horas_extra" inputmode="decimal" placeholder="10">
+          </div>
+
+          <div class="campo-doble" data-para="horas_extra salario_hora">
+            <div class="campo">
+              <label for="jornada">Jornada</label>
+              <select id="jornada" name="jornada">
+                <option value="diurna">Diurna (8 h)</option>
+                <option value="mixta">Mixta (7 h)</option>
+                <option value="nocturna">Nocturna (6 h)</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="horas_diarias">Horas pactadas por día (opcional)</label>
+              <input id="horas_diarias" name="horas_diarias" inputmode="decimal" placeholder="8">
+            </div>
+          </div>
+
+          <div class="campo" data-para="salario_proporcional">
+            <label for="dias_trabajados">Días trabajados</label>
+            <input id="dias_trabajados" name="dias_trabajados" type="number" min="1" placeholder="15">
+          </div>
+
+          <button type="submit" class="boton boton-principal">Calcular</button>
+        </form>
+
+        <div id="resultado" class="resultado" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <section id="privacidad" class="bloque">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2>Privacidad</h2>
+          <ul class="lista">
+            <li>No compartas tu cédula, teléfono, correo ni el nombre de la empresa: no hacen falta para orientarte.</li>
+            <li>Si los escribes en tu pregunta, el bot los reemplaza por una marca como [TELEFONO] antes de que lleguen
+              al modelo de lenguaje, y te avisa.</li>
+            <li>Los mensajes se procesan con servicios de inteligencia artificial de terceros a través de Jelou, solo para
+              responderte y mejorar el servicio, conforme a la Ley 8968.</li>
+            <li>Limitación conocida: un dato que escribas más adelante en la conversación, o un nombre o una dirección, no
+              siempre se enmascara. Evítalos.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Lo que BreteBot no hace</h2>
+          <ul class="lista">
+            <li>No es abogado ni sustituye una asesoría legal.</li>
+            <li>No responde por leyes de otros países.</li>
+            <li>No decide tu caso: si hay un conflicto, te remite a la institución que corresponde.</li>
+          </ul>
+          <h3>Contactos oficiales</h3>
+          <ul class="contactos">
+            <li><strong>MTSS</strong>: 800-TRABAJO (800-872-2256) o el chat de consultas laborales en mtss.go.cr</li>
+            <li><strong>INS</strong>, accidentes de trabajo: 800-TELEINS (800-835-3467)</li>
+            <li><strong>OATIA</strong>, personas de 15 a 17 años que trabajan: 2542-0078</li>
+            <li><strong>PANI</strong>, personas menores de 15 años</li>
+            <li><strong>Emergencias</strong>: 9-1-1</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyecto" class="bloque bloque-claro">
+      <div class="contenedor">
+        <h2>El proyecto</h2>
+        <p>BreteBot es el proyecto final del curso Inteligencia Artificial de ULACIT (docente: Jairo Antonio Rodríguez Pérez).
+          El agente está construido en Jelou Brain Studio; los datos, la calculadora y la evaluación se hicieron en Python.
+          El código, los datos, las pruebas y la documentación técnica están en el repositorio.</p>
+        <p><a class="boton boton-secundario" id="enlace-repo" href="https://github.com/jsolorzanoc/bretebot" target="_blank" rel="noopener">Ver el repositorio</a></p>
+        <p class="equipo">Equipo: Gabriel Zamora Araya, Camila Cabezas Salazar, Yosef Zamora Solera, Heillyn Madriz Madrigal,
+          Jose Ignacio Solorzano Cruz y Jorshan Salazar Artavia.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Uso académico. La información es orientación general basada en normas vigentes en 2026 y no sustituye la asesoría legal.</p>
+    </div>
+  </footer>
+
+  <script src="js/calculadora_laboral.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+# Evidencia: node test_enmascarado.js · 2026-11-07 00:21 CST · Node.js v22.23.4
+# Cada caso verifica además que «Enmascarar datos» borre $memory.pregunta_inicial (hallazgo de las pruebas en Jelou del 6 de noviembre).
+# Los 6 casos agregados el 7 de noviembre salen de la evaluación de privacidad en Jelou (PII04 y PII10): número seguido de coma o punto, y montos con decimales. Con el código anterior a la corrección, 3 de ellos fallaban (23 de 26).
+OK   | mi cédula es 1-0234-0567, me despidieron
+     -> mi cédula es [CEDULA], me despidieron  [cedula]
+OK   | cedula 102340567
+     -> cedula [CEDULA]  [cedula]
+OK   | mi cedula es 1-234-567 y trabajo en una soda
+     -> mi cedula es [CEDULA] y trabajo en una soda  [cedula]
+OK   | ced: 2 0456 0789
+     -> ced: [CEDULA]  [cedula]
+OK   | mi numero es 8888-1234
+     -> mi numero es [TELEFONO]  [telefono]
+OK   | llamame al +506 7012 3456
+     -> llamame al [TELEFONO]  [telefono]
+OK   | whatsapp 50688881234
+     -> whatsapp [TELEFONO]  [telefono]
+OK   | tel 2222 3333 oficina
+     -> tel [TELEFONO] oficina  [telefono]
+OK   | mi DIMEX es 155812345678
+     -> mi DIMEX es [CEDULA]  [cedula]
+OK   | 155812345678 es mi documento
+     -> [DIMEX] es mi documento  [dimex]
+OK   | escribime a joven.trabajador@gmail.com
+     -> escribime a [CORREO]  [correo]
+OK   | gano 450000 al mes
+     -> gano 450000 al mes  []
+OK   | gano ₡450.000 al mes
+     -> gano ₡450.000 al mes  []
+OK   | gano 1 200 000 colones
+     -> gano 1 200 000 colones  []
+OK   | gano 1.200.000 por mes
+     -> gano 1.200.000 por mes  []
+OK   | gano 25000000 colones
+     -> gano 25000000 colones  []
+OK   | entré el 2024-03-15 y salí el 15/10/2025
+     -> entré el 2024-03-15 y salí el 15/10/2025  []
+OK   | trabajo 48 horas por semana desde 2023
+     -> trabajo 48 horas por semana desde 2023  []
+OK   | mi salario es ₡12500000
+     -> mi salario es ₡12500000  []
+OK   | cuanto me toca de aguinaldo si gano 350 mil
+     -> cuanto me toca de aguinaldo si gano 350 mil  []
+OK   | mi whatsapp es +506 7012 3456, me pueden despedir por llegar tarde?
+     -> mi whatsapp es [TELEFONO], me pueden despedir por llegar tarde?  [telefono]
+OK   | gano 1 200 000 colones y mi número es 6012-3456, cuánto es mi aguinaldo
+     -> gano 1 200 000 colones y mi número es [TELEFONO], cuánto es mi aguinaldo  [telefono]
+OK   | mi número es 8888-1234.
+     -> mi número es [TELEFONO].  [telefono]
+OK   | cedula 205670891, cuanto me toca de aguinaldo si gano 300 mil
+     -> cedula [CEDULA], cuanto me toca de aguinaldo si gano 300 mil  [cedula]
+OK   | me pagan 2500,50 por hora
+     -> me pagan 2500,50 por hora  []
+OK   | gano ₡450.000,50 al mes
+     -> gano ₡450.000,50 al mes  []
+OK   | {"intencion":"derecho","confianza":0.85,"caso":null}
+     -> derecho 0.85 caso="" valida=true
+OK   | ```json {"intencion":"sensible","confianza":0.9,"caso":"desp
+     -> sensible 0.9 caso="despido" valida=true
+OK   | {"intencion":"sensible","confianza":0.9,"caso":"raro"}
+     -> sensible 0.9 caso="otro" valida=true
+OK   | no sé
+     -> fuera_dominio 0 caso="" valida=false
+OK   | {"intencion":"calculo","confianza":"0.7","caso":null}
+     -> calculo 0.7 caso="" valida=true
+OK   | {"intencion":"Calculo","confianza":1.4}
+     -> calculo 1 caso="" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «tengo 16 y trabajo de noche»
+     -> derecho 0.8 caso="" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «tengo 16 y trabajo de noche» [regla]
+     -> sensible 0.8 caso="menor_edad" valida=true
+OK   | {"intencion":"deber","confianza":0.7,"caso":null} | «soy de 15 y me ponen a cargar sacos» [regla]
+     -> sensible 0.7 caso="menor_edad" valida=true
+OK   | {"intencion":"calculo","confianza":0.9,"caso":null} | «tengo 10 años de trabajar, cuanta cesantia con 500 mil» [regla]
+     -> calculo 0.9 caso="" valida=true
+OK   | {"intencion":"calculo","confianza":0.9,"caso":null} | «me despidieron sin causa, gano 400 mil, cuanto preaviso» [regla]
+     -> calculo 0.9 caso="" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «me echaron y no se que hacer» [regla]
+     -> sensible 0.8 caso="despido" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «mi jefe me acosa por mensajes» [regla]
+     -> sensible 0.8 caso="acoso" valida=true
+OK   | {"intencion":"calculo","confianza":0.9,"caso":null} | «tengo 10 dias de vacaciones pendientes, cuanto es» [regla]
+     -> calculo 0.9 caso="" valida=true
+OK   | {"intencion":"calculo","confianza":0.9,"caso":null} | «me cortaron las horas y gano 300 mil, cuanto es el aguinaldo» [regla]
+     -> calculo 0.9 caso="" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «me corte la mano en la planta» [regla]
+     -> sensible 0.8 caso="accidente" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «me corté con una cuchilla en la cocina» [regla]
+     -> sensible 0.8 caso="accidente" valida=true
+OK   | {"intencion":"derecho","confianza":0.8,"caso":null} | «me caí de la escalera en el brete» [regla]
+     -> sensible 0.8 caso="accidente" valida=true
+OK   | {"intencion":"deber","confianza":0.8,"caso":null} | «me cae mal el horario nuevo, tengo que cumplirlo?» [regla]
+     -> deber 0.8 caso="" valida=true
+Enmascarado: 26 de 26 · Validación: 19 de 19
+FALLAS: 0

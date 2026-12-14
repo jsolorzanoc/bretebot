@@ -1,0 +1,131 @@
+{
+  "anio": 2026,
+  "version": "1.1.0",
+  "nota": "Parámetros legales de la calculadora de BreteBot. Cada valor indica su fuente. Los valores marcados con VERIFICAR deben confirmarse en el texto vigente del SCIJ antes de publicar una versión.",
+  "salario_diario": {
+    "divisor_mensual": 30,
+    "fuente": "MTSS (s. f.), Temas laborales, sección Preaviso y Cesantía: para pago mensual se divide el monto mensual entre 30 días. Aplica también al pago quincenal (folleto Vacaciones del MTSS)."
+  },
+  "jornadas": {
+    "horas_diarias": {
+      "diurna": 8,
+      "mixta": 7,
+      "nocturna": 6
+    },
+    "horas_semanales": {
+      "diurna": 48,
+      "mixta": 42,
+      "nocturna": 36
+    },
+    "horas_diarias_maximas": 12,
+    "articulo": "Código de Trabajo, arts. 136 y 138",
+    "fuente": "MTSS (s. f.), Temas laborales, sección Jornadas de trabajo: diurna de 8 horas por día y 48 por semana; mixta de 7 y 42; nocturna de 6 y 36."
+  },
+  "salario_hora": {
+    "articulo": "Código de Trabajo, arts. 136 y 138; MTSS, salario diario = mensual / 30",
+    "fuente": "MTSS (s. f.), Temas laborales: el salario mensual se divide entre 30 para obtener el diario, y el diario entre las horas de la jornada ordinaria para obtener el de una hora."
+  },
+  "horas_extra": {
+    "recargo": 0.5,
+    "articulo": "Código de Trabajo, arts. 139 y 140",
+    "fuente": "MTSS (s. f.), Temas laborales, sección Jornada extraordinaria: cada hora extra se paga a tiempo y medio (hora ordinaria más 50 %), en feriado se paga doble, y la jornada ordinaria más la extraordinaria no puede pasar de 12 horas en un día."
+  },
+  "salario_proporcional": {
+    "articulo": "MTSS, Temas laborales: salario diario = salario mensual / 30",
+    "fuente": "MTSS (s. f.), Temas laborales: para pago mensual se divide el monto mensual entre 30 días."
+  },
+  "aguinaldo": {
+    "divisor": 12,
+    "meses_maximos": 12,
+    "periodo": "1 de diciembre del año anterior al 30 de noviembre",
+    "articulo": "Ley 2412, Ley de aguinaldo para la empresa privada",
+    "fuente": "MTSS (s. f.), Temas laborales, sección Aguinaldo: suma de salarios ordinarios y extraordinarios del período dividida entre doce."
+  },
+  "preaviso": {
+    "tramos": [
+      {
+        "desde_meses": 3,
+        "hasta_meses": 6,
+        "hasta_incluido": true,
+        "dias": 7,
+        "texto": "una semana"
+      },
+      {
+        "desde_meses": 6,
+        "hasta_meses": 12,
+        "hasta_incluido": false,
+        "dias": 15,
+        "texto": "quince días"
+      },
+      {
+        "desde_meses": 12,
+        "hasta_meses": null,
+        "hasta_incluido": false,
+        "dias": 30,
+        "texto": "un mes"
+      }
+    ],
+    "articulo": "Código de Trabajo, art. 28",
+    "fuente": "Código de Trabajo, art. 28; MTSS (s. f.), Temas laborales. VERIFICAR en SCIJ los límites exactos de 3 y 6 meses."
+  },
+  "cesantia": {
+    "dias_3_a_6_meses": 7,
+    "dias_6_a_12_meses": 14,
+    "tabla_dias_por_anio": {
+      "1": 19.5,
+      "2": 20,
+      "3": 20.5,
+      "4": 21,
+      "5": 21.24,
+      "6": 21.5,
+      "7": 22,
+      "8": 22,
+      "9": 22,
+      "10": 21.5,
+      "11": 21,
+      "12": 20.5,
+      "13": 20
+    },
+    "fraccion_que_suma_un_anio_meses": 6,
+    "tope_anios": 8,
+    "articulo": "Código de Trabajo, art. 29",
+    "fuente": "Código de Trabajo, art. 29 (tabla por año laborado o fracción superior a seis meses; tope de ocho años); MTSS (s. f.), Temas laborales."
+  },
+  "base_preaviso_cesantia": {
+    "meses_promedio": 6,
+    "articulo": "Código de Trabajo, art. 30",
+    "fuente": "Promedio de salarios ordinarios y extraordinarios de los últimos seis meses o de la fracción menor (Código de Trabajo, art. 30; MTSS, s. f.)."
+  },
+  "vacaciones": {
+    "semanas_periodo": 50,
+    "dias_pago_periodo_completo": 14,
+    "dias_por_mes_proporcional": 1,
+    "meses_promedio": 12,
+    "articulo": "Código de Trabajo, arts. 153 y 157",
+    "fuente": "Dos semanas por cada cincuenta semanas; si la relación termina antes, un día por cada mes trabajado; pago = salario mensual promedio / 30 x días (folleto Vacaciones del MTSS). VERIFICAR en SCIJ el número de artículo del cálculo (157) y el promedio de las últimas cincuenta semanas."
+  },
+  "feriados_2026": {
+    "fuente": "MTSS (2026). Calendario de feriados 2026. https://www.mtss.go.cr/temas-laborales/feriados/feriados_calendario_2026.pdf",
+    "pago_obligatorio": [
+      "2026-01-01",
+      "2026-04-02",
+      "2026-04-03",
+      "2026-04-11",
+      "2026-05-01",
+      "2026-07-25",
+      "2026-08-15",
+      "2026-09-15",
+      "2026-12-25"
+    ],
+    "pago_no_obligatorio": [
+      "2026-08-02",
+      "2026-08-31",
+      "2026-12-01"
+    ]
+  },
+  "salarios_minimos_2026": {
+    "fuente": "MTSS (2025a). Lista de salarios mínimos por ocupación, sector privado, año 2026.",
+    "estado": "PENDIENTE: transcribir las categorías que use el bot (por ejemplo, trabajador no calificado genérico) desde el PDF oficial.",
+    "categorias": {}
+  }
+}

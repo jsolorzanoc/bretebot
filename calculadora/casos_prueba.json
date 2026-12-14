@@ -1,0 +1,931 @@
+{
+  "descripcion": "Casos de prueba de la calculadora laboral. Los montos esperados se calcularon a mano con la fórmula de parametros_2026.json; A1 y A2 son los ejemplos oficiales del MTSS (Temas laborales, sección Aguinaldo) y CP01 a CP06 son los casos de prueba propuestos en la Parte 3. Los mismos casos se corren en Python (pytest) y en la Tool de Jelou (JavaScript).",
+  "casos": [
+    {
+      "id": "A1",
+      "tipo": "aguinaldo",
+      "descripcion": "Ejemplo MTSS (María): 250 000 en diciembre y 270 000 de enero a noviembre",
+      "entrada": {
+        "salarios": [
+          250000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000,
+          270000
+        ]
+      },
+      "esperado": {
+        "monto": 268333.33
+      }
+    },
+    {
+      "id": "A2",
+      "tipo": "aguinaldo",
+      "descripcion": "Ejemplo MTSS (Juan): abril a noviembre, total 2 050 000 (proporcional)",
+      "entrada": {
+        "salarios": [
+          250000,
+          250000,
+          250000,
+          250000,
+          250000,
+          250000,
+          275000,
+          275000
+        ]
+      },
+      "esperado": {
+        "monto": 170833.33
+      }
+    },
+    {
+      "id": "A3",
+      "tipo": "aguinaldo",
+      "descripcion": "Salario fijo de 400 000 los 12 meses",
+      "entrada": {
+        "salarios": [
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000
+        ]
+      },
+      "esperado": {
+        "monto": 400000.0
+      }
+    },
+    {
+      "id": "A4",
+      "tipo": "aguinaldo",
+      "descripcion": "Salario variable con horas extra en dos meses",
+      "entrada": {
+        "salarios": [
+          350000,
+          362500,
+          350000,
+          371250,
+          350000,
+          350000,
+          350000,
+          350000,
+          350000,
+          350000,
+          350000,
+          350000
+        ]
+      },
+      "esperado": {
+        "monto": 352812.5
+      }
+    },
+    {
+      "id": "A5",
+      "tipo": "aguinaldo",
+      "descripcion": "Borde: sin salarios en el período",
+      "entrada": {
+        "salarios": []
+      },
+      "esperado": {
+        "monto": 0.0
+      }
+    },
+    {
+      "id": "A6",
+      "tipo": "aguinaldo",
+      "descripcion": "Borde: texto con símbolo de colón y puntos de miles",
+      "entrada": {
+        "salarios": "₡300.000; ₡300.000; ₡300.000"
+      },
+      "esperado": {
+        "monto": 75000.0
+      }
+    },
+    {
+      "id": "V1",
+      "tipo": "vacaciones",
+      "descripcion": "5 meses (menos de 50 semanas), salario 300 000",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-05-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ]
+      },
+      "esperado": {
+        "monto": 50000.0,
+        "dias": 5
+      }
+    },
+    {
+      "id": "V2",
+      "tipo": "vacaciones",
+      "descripcion": "Borde: justo un año con un período completo pendiente (14 días)",
+      "entrada": {
+        "fecha_ingreso": "2025-03-01",
+        "fecha_salida": "2026-02-28",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "dias_pendientes": 14
+      },
+      "esperado": {
+        "monto": 140000.0,
+        "dias": 14
+      }
+    },
+    {
+      "id": "V3",
+      "tipo": "vacaciones",
+      "descripcion": "2 años y 7 meses: 7 días del período en curso, salario 450 000",
+      "entrada": {
+        "fecha_ingreso": "2023-06-15",
+        "fecha_salida": "2026-01-14",
+        "salarios": [
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000
+        ]
+      },
+      "esperado": {
+        "monto": 105000.0,
+        "dias": 7
+      }
+    },
+    {
+      "id": "V4",
+      "tipo": "vacaciones",
+      "descripcion": "Borde: menos de un mes trabajado",
+      "entrada": {
+        "fecha_ingreso": "2026-03-01",
+        "fecha_salida": "2026-03-20",
+        "salarios": [
+          300000
+        ]
+      },
+      "esperado": {
+        "monto": 0.0,
+        "dias": 0
+      }
+    },
+    {
+      "id": "V5",
+      "tipo": "vacaciones",
+      "descripcion": "Salario variable, 5 meses (promedio 300 100)",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-05-31",
+        "salarios": [
+          275000,
+          300000,
+          325000,
+          310000,
+          290500
+        ]
+      },
+      "esperado": {
+        "monto": 50016.67,
+        "dias": 5
+      }
+    },
+    {
+      "id": "V6",
+      "tipo": "vacaciones",
+      "descripcion": "Borde: 51 semanas en el primer año (período completo)",
+      "entrada": {
+        "fecha_ingreso": "2025-03-01",
+        "fecha_salida": "2026-02-20",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ]
+      },
+      "esperado": {
+        "monto": 140000.0,
+        "dias": 14
+      }
+    },
+    {
+      "id": "P1",
+      "tipo": "preaviso",
+      "descripcion": "Borde: menos de 3 meses (período de prueba)",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-03-15",
+        "salarios": [
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 0.0,
+        "dias": 0
+      }
+    },
+    {
+      "id": "P2",
+      "tipo": "preaviso",
+      "descripcion": "5 meses, despido sin justa causa: una semana",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-05-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 70000.0,
+        "dias": 7
+      }
+    },
+    {
+      "id": "P3",
+      "tipo": "preaviso",
+      "descripcion": "Borde: justo 6 meses (todavía una semana)",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-06-30",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 70000.0,
+        "dias": 7
+      }
+    },
+    {
+      "id": "P4",
+      "tipo": "preaviso",
+      "descripcion": "10 meses: quince días, salario 400 000",
+      "entrada": {
+        "fecha_ingreso": "2025-06-01",
+        "fecha_salida": "2026-03-31",
+        "salarios": [
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 200000.0,
+        "dias": 15
+      }
+    },
+    {
+      "id": "P5",
+      "tipo": "preaviso",
+      "descripcion": "Borde: justo un año: un mes, salario 450 000",
+      "entrada": {
+        "fecha_ingreso": "2025-03-01",
+        "fecha_salida": "2026-02-28",
+        "salarios": [
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 450000.0,
+        "dias": 30
+      }
+    },
+    {
+      "id": "P6",
+      "tipo": "preaviso",
+      "descripcion": "Salario variable: promedio de los últimos 6 de 8 salarios",
+      "entrada": {
+        "fecha_ingreso": "2024-01-01",
+        "fecha_salida": "2026-01-31",
+        "salarios": [
+          280000,
+          290000,
+          300000,
+          320000,
+          310000,
+          330000,
+          340000,
+          350000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 325000.0,
+        "dias": 30
+      }
+    },
+    {
+      "id": "P7",
+      "tipo": "preaviso",
+      "descripcion": "Renuncia: la persona trabajadora debe avisar; no hay pago",
+      "entrada": {
+        "fecha_ingreso": "2024-01-01",
+        "fecha_salida": "2026-01-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "renuncia"
+      },
+      "esperado": {
+        "monto": 0.0,
+        "dias": 30
+      }
+    },
+    {
+      "id": "C1",
+      "tipo": "cesantia",
+      "descripcion": "Borde: menos de 3 meses",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-03-15",
+        "salarios": [
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 0.0,
+        "dias": 0
+      }
+    },
+    {
+      "id": "C2",
+      "tipo": "cesantia",
+      "descripcion": "5 meses: siete días",
+      "entrada": {
+        "fecha_ingreso": "2026-01-01",
+        "fecha_salida": "2026-05-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 70000.0,
+        "dias": 7
+      }
+    },
+    {
+      "id": "C3",
+      "tipo": "cesantia",
+      "descripcion": "10 meses: catorce días, salario 400 000",
+      "entrada": {
+        "fecha_ingreso": "2025-06-01",
+        "fecha_salida": "2026-03-31",
+        "salarios": [
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 186666.67,
+        "dias": 14
+      }
+    },
+    {
+      "id": "C4",
+      "tipo": "cesantia",
+      "descripcion": "Borde: justo un año: 19,5 días",
+      "entrada": {
+        "fecha_ingreso": "2025-03-01",
+        "fecha_salida": "2026-02-28",
+        "salarios": [
+          450000,
+          450000,
+          450000,
+          450000,
+          450000,
+          450000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 292500.0,
+        "dias": 19.5
+      }
+    },
+    {
+      "id": "C5",
+      "tipo": "cesantia",
+      "descripcion": "2 años y 7 meses: la fracción mayor de 6 meses suma un año (20,5 x 3)",
+      "entrada": {
+        "fecha_ingreso": "2023-06-15",
+        "fecha_salida": "2026-01-14",
+        "salarios": [
+          600000,
+          600000,
+          600000,
+          600000,
+          600000,
+          600000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 1230000.0,
+        "dias": 61.5
+      }
+    },
+    {
+      "id": "C6",
+      "tipo": "cesantia",
+      "descripcion": "1 año y 5 meses: la fracción no suma (19,5 x 1)",
+      "entrada": {
+        "fecha_ingreso": "2024-09-01",
+        "fecha_salida": "2026-01-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 195000.0,
+        "dias": 19.5
+      }
+    },
+    {
+      "id": "C7",
+      "tipo": "cesantia",
+      "descripcion": "10 años y 3 meses: tope de 8 años (21,5 x 8)",
+      "entrada": {
+        "fecha_ingreso": "2015-11-01",
+        "fecha_salida": "2026-01-31",
+        "salarios": [
+          500000,
+          500000,
+          500000,
+          500000,
+          500000,
+          500000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 2866666.67,
+        "dias": 172
+      }
+    },
+    {
+      "id": "C8",
+      "tipo": "cesantia",
+      "descripcion": "Borde: justo 6 años y 6 meses (la fracción igual a 6 meses no suma)",
+      "entrada": {
+        "fecha_ingreso": "2019-07-01",
+        "fecha_salida": "2025-12-31",
+        "salarios": [
+          300000,
+          300000,
+          300000,
+          300000,
+          300000,
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      },
+      "esperado": {
+        "monto": 1290000.0,
+        "dias": 129
+      }
+    },
+    {
+      "id": "C9",
+      "tipo": "cesantia",
+      "descripcion": "Renuncia: no corresponde cesantía",
+      "entrada": {
+        "fecha_ingreso": "2023-06-15",
+        "fecha_salida": "2026-01-14",
+        "salarios": [
+          600000,
+          600000,
+          600000,
+          600000,
+          600000,
+          600000
+        ],
+        "motivo_salida": "renuncia"
+      },
+      "esperado": {
+        "monto": 0.0,
+        "dias": 61.5
+      }
+    },
+    {
+      "id": "CP01",
+      "tipo": "aguinaldo",
+      "descripcion": "Parte 3, CP01: ₡4 800 000 / 12 (mismo cálculo que A3)",
+      "entrada": {
+        "salarios": [
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000,
+          400000
+        ]
+      },
+      "esperado": {
+        "monto": 400000.0
+      }
+    },
+    {
+      "id": "CP02",
+      "tipo": "horas_extra",
+      "descripcion": "Parte 3, CP02: hora de ₡2 000 × 1,5 × 5 horas (salario de 480 000, jornada diurna)",
+      "entrada": {
+        "salarios": [
+          480000
+        ],
+        "horas_extra": 5,
+        "jornada": "diurna"
+      },
+      "esperado": {
+        "monto": 15000.0
+      }
+    },
+    {
+      "id": "CP03",
+      "tipo": "salario_hora",
+      "descripcion": "Parte 3, CP03: ₡480 000 / 240 horas (30 días × 8 horas)",
+      "entrada": {
+        "salarios": [
+          480000
+        ],
+        "jornada": "diurna"
+      },
+      "esperado": {
+        "monto": 2000.0
+      }
+    },
+    {
+      "id": "CP04",
+      "tipo": "salario_proporcional",
+      "descripcion": "Parte 3, CP04: salario diario de ₡15 000 × 10 días (salario de 450 000)",
+      "entrada": {
+        "salarios": [
+          450000
+        ],
+        "dias_trabajados": 10
+      },
+      "esperado": {
+        "monto": 150000.0,
+        "dias": 10
+      }
+    },
+    {
+      "id": "H1",
+      "tipo": "horas_extra",
+      "descripcion": "Una hora extra con 360 000 y jornada de 48 horas (diurna)",
+      "entrada": {
+        "salarios": [
+          360000
+        ],
+        "horas_extra": 1,
+        "jornada": "diurna"
+      },
+      "esperado": {
+        "monto": 2250.0
+      }
+    },
+    {
+      "id": "H2",
+      "tipo": "horas_extra",
+      "descripcion": "Jornada nocturna de 6 horas: 4 horas extra con 360 000",
+      "entrada": {
+        "salarios": [
+          360000
+        ],
+        "horas_extra": 4,
+        "jornada": "nocturna"
+      },
+      "esperado": {
+        "monto": 12000.0
+      }
+    },
+    {
+      "id": "H3",
+      "tipo": "horas_extra",
+      "descripcion": "Jornada mixta de 7 horas: 3 horas extra con 420 000",
+      "entrada": {
+        "salarios": [
+          420000
+        ],
+        "horas_extra": 3,
+        "jornada": "mixta"
+      },
+      "esperado": {
+        "monto": 9000.0
+      }
+    },
+    {
+      "id": "H4",
+      "tipo": "horas_extra",
+      "descripcion": "Medio tiempo de 4 horas pactadas: 2 horas extra con 240 000",
+      "entrada": {
+        "salarios": [
+          240000
+        ],
+        "horas_extra": 2,
+        "horas_diarias": 4
+      },
+      "esperado": {
+        "monto": 6000.0
+      }
+    },
+    {
+      "id": "H5",
+      "tipo": "horas_extra",
+      "descripcion": "Horas con decimales: 2,5 horas extra con 350 000 (diurna)",
+      "entrada": {
+        "salarios": [
+          350000
+        ],
+        "horas_extra": "2,5",
+        "jornada": "diurna"
+      },
+      "esperado": {
+        "monto": 5468.75
+      }
+    },
+    {
+      "id": "S1",
+      "tipo": "salario_hora",
+      "descripcion": "Jornada mixta: 350 000 / (30 × 7)",
+      "entrada": {
+        "salarios": [
+          350000
+        ],
+        "jornada": "mixta"
+      },
+      "esperado": {
+        "monto": 1666.67
+      }
+    },
+    {
+      "id": "S2",
+      "tipo": "salario_hora",
+      "descripcion": "Jornada nocturna: 300 000 / (30 × 6)",
+      "entrada": {
+        "salarios": [
+          300000
+        ],
+        "jornada": "nocturna"
+      },
+      "esperado": {
+        "monto": 1666.67
+      }
+    },
+    {
+      "id": "R1",
+      "tipo": "salario_proporcional",
+      "descripcion": "Salario de un día con 450 000",
+      "entrada": {
+        "salarios": [
+          450000
+        ],
+        "dias_trabajados": 1
+      },
+      "esperado": {
+        "monto": 15000.0,
+        "dias": 1
+      }
+    },
+    {
+      "id": "R2",
+      "tipo": "salario_proporcional",
+      "descripcion": "17 días con 320 000",
+      "entrada": {
+        "salarios": [
+          320000
+        ],
+        "dias_trabajados": 17
+      },
+      "esperado": {
+        "monto": 181333.33,
+        "dias": 17
+      }
+    }
+  ],
+  "errores_esperados": [
+    {
+      "id": "E1",
+      "descripcion": "Fecha de salida anterior a la de ingreso",
+      "tipo": "cesantia",
+      "entrada": {
+        "fecha_ingreso": "2026-05-01",
+        "fecha_salida": "2026-01-01",
+        "salarios": [
+          300000
+        ],
+        "motivo_salida": "despido_con_responsabilidad"
+      }
+    },
+    {
+      "id": "E2",
+      "descripcion": "Más de 12 salarios para el aguinaldo",
+      "tipo": "aguinaldo",
+      "entrada": {
+        "salarios": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "id": "E3",
+      "descripcion": "Salario negativo",
+      "tipo": "aguinaldo",
+      "entrada": {
+        "salarios": [
+          300000,
+          -5
+        ]
+      }
+    },
+    {
+      "id": "E4",
+      "descripcion": "Motivo de salida desconocido",
+      "tipo": "preaviso",
+      "entrada": {
+        "fecha_ingreso": "2025-01-01",
+        "fecha_salida": "2026-01-01",
+        "salarios": [
+          300000
+        ],
+        "motivo_salida": "me fui"
+      }
+    },
+    {
+      "id": "CP05",
+      "descripcion": "Parte 3, CP05: salario negativo",
+      "tipo": "salario_hora",
+      "entrada": {
+        "salarios": [
+          -480000
+        ],
+        "jornada": "diurna"
+      }
+    },
+    {
+      "id": "CP06",
+      "descripcion": "Parte 3, CP06: campo vacío (falta el salario)",
+      "tipo": "horas_extra",
+      "entrada": {
+        "salarios": "",
+        "horas_extra": 5,
+        "jornada": "diurna"
+      }
+    },
+    {
+      "id": "E5",
+      "descripcion": "Horas extra negativas",
+      "tipo": "horas_extra",
+      "entrada": {
+        "salarios": [
+          480000
+        ],
+        "horas_extra": -2,
+        "jornada": "diurna"
+      }
+    },
+    {
+      "id": "E6",
+      "descripcion": "Falta la cantidad de horas extra",
+      "tipo": "horas_extra",
+      "entrada": {
+        "salarios": [
+          480000
+        ],
+        "jornada": "diurna"
+      }
+    },
+    {
+      "id": "E7",
+      "descripcion": "Jornada no reconocida",
+      "tipo": "salario_hora",
+      "entrada": {
+        "salarios": [
+          480000
+        ],
+        "jornada": "doble"
+      }
+    },
+    {
+      "id": "E8",
+      "descripcion": "Cero días trabajados",
+      "tipo": "salario_proporcional",
+      "entrada": {
+        "salarios": [
+          450000
+        ],
+        "dias_trabajados": 0
+      }
+    }
+  ]
+}

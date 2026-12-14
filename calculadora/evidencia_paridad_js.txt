@@ -1,0 +1,53 @@
+PASA  A1   aguinaldo            esperado=   268333.33 obtenido=   268333.33
+PASA  A2   aguinaldo            esperado=   170833.33 obtenido=   170833.33
+PASA  A3   aguinaldo            esperado=   400000.00 obtenido=   400000.00
+PASA  A4   aguinaldo            esperado=   352812.50 obtenido=   352812.50
+PASA  A5   aguinaldo            esperado=        0.00 obtenido=        0.00
+PASA  A6   aguinaldo            esperado=    75000.00 obtenido=    75000.00
+PASA  V1   vacaciones           esperado=    50000.00 obtenido=    50000.00
+PASA  V2   vacaciones           esperado=   140000.00 obtenido=   140000.00
+PASA  V3   vacaciones           esperado=   105000.00 obtenido=   105000.00
+PASA  V4   vacaciones           esperado=        0.00 obtenido=        0.00
+PASA  V5   vacaciones           esperado=    50016.67 obtenido=    50016.67
+PASA  V6   vacaciones           esperado=   140000.00 obtenido=   140000.00
+PASA  P1   preaviso             esperado=        0.00 obtenido=        0.00
+PASA  P2   preaviso             esperado=    70000.00 obtenido=    70000.00
+PASA  P3   preaviso             esperado=    70000.00 obtenido=    70000.00
+PASA  P4   preaviso             esperado=   200000.00 obtenido=   200000.00
+PASA  P5   preaviso             esperado=   450000.00 obtenido=   450000.00
+PASA  P6   preaviso             esperado=   325000.00 obtenido=   325000.00
+PASA  P7   preaviso             esperado=        0.00 obtenido=        0.00
+PASA  C1   cesantia             esperado=        0.00 obtenido=        0.00
+PASA  C2   cesantia             esperado=    70000.00 obtenido=    70000.00
+PASA  C3   cesantia             esperado=   186666.67 obtenido=   186666.67
+PASA  C4   cesantia             esperado=   292500.00 obtenido=   292500.00
+PASA  C5   cesantia             esperado=  1230000.00 obtenido=  1230000.00
+PASA  C6   cesantia             esperado=   195000.00 obtenido=   195000.00
+PASA  C7   cesantia             esperado=  2866666.67 obtenido=  2866666.67
+PASA  C8   cesantia             esperado=  1290000.00 obtenido=  1290000.00
+PASA  C9   cesantia             esperado=        0.00 obtenido=        0.00
+PASA  CP01 aguinaldo            esperado=   400000.00 obtenido=   400000.00
+PASA  CP02 horas_extra          esperado=    15000.00 obtenido=    15000.00
+PASA  CP03 salario_hora         esperado=     2000.00 obtenido=     2000.00
+PASA  CP04 salario_proporcional esperado=   150000.00 obtenido=   150000.00
+PASA  H1   horas_extra          esperado=     2250.00 obtenido=     2250.00
+PASA  H2   horas_extra          esperado=    12000.00 obtenido=    12000.00
+PASA  H3   horas_extra          esperado=     9000.00 obtenido=     9000.00
+PASA  H4   horas_extra          esperado=     6000.00 obtenido=     6000.00
+PASA  H5   horas_extra          esperado=     5468.75 obtenido=     5468.75
+PASA  S1   salario_hora         esperado=     1666.67 obtenido=     1666.67
+PASA  S2   salario_hora         esperado=     1666.67 obtenido=     1666.67
+PASA  R1   salario_proporcional esperado=    15000.00 obtenido=    15000.00
+PASA  R2   salario_proporcional esperado=   181333.33 obtenido=   181333.33
+PASA  E1   error esperado: Fecha de salida anterior a la de ingreso
+PASA  E2   error esperado: Más de 12 salarios para el aguinaldo
+PASA  E3   error esperado: Salario negativo
+PASA  E4   error esperado: Motivo de salida desconocido
+PASA  CP05 error esperado: Parte 3, CP05: salario negativo
+PASA  CP06 error esperado: Parte 3, CP06: campo vacío (falta el salario)
+PASA  E5   error esperado: Horas extra negativas
+PASA  E6   error esperado: Falta la cantidad de horas extra
+PASA  E7   error esperado: Jornada no reconocida
+PASA  E8   error esperado: Cero días trabajados
+
+Resultado: 51 pasan, 0 fallan (Node.js v22.23.4)

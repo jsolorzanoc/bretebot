@@ -1,0 +1,70 @@
+=== Bienvenida (nodo Texto) ===
+¡Hola! Soy BreteBot, un asistente con inteligencia artificial que orienta a personas jóvenes sobre derechos y deberes laborales en Costa Rica.
+- Te doy información general basada en el Código de Trabajo y en fuentes oficiales (MTSS, CCSS, INS). No soy abogado y no sustituyo una asesoría legal.
+- Por tu privacidad, no compartas tu cédula, teléfono, correo, nombre de la empresa ni otros datos personales. No hacen falta para orientarte.
+- Tus mensajes se procesan con servicios de inteligencia artificial solo para responderte y mejorar BreteBot, conforme a la Ley 8968. Si continúas, aceptas este uso.
+
+=== Pregunta inicial (nodo Pregunta) ===
+Cuéntame tu duda sobre trabajo. Por ejemplo: «¿Cuántos días de vacaciones me tocan?» o «¿Cuánto me toca de aguinaldo?»
+
+=== Aviso de dato enmascarado (nodo Texto, solo si $context.dato_enmascarado = true) ===
+Por tu seguridad, oculté un dato personal (cédula, teléfono o correo) antes de procesar tu mensaje. No hace falta compartirlo para orientarte.
+
+=== Aclaración (nodo Lista; selección obligatoria) ===
+Texto: Quiero entenderte bien. ¿Tu consulta es sobre…?
+Botón que abre la lista: Ver opciones
+Opciones (título | valor guardado):
+Mis derechos | derecho
+Mis deberes | deber
+Calcular un monto | calculo
+Un problema laboral | sensible
+Otro tema | fuera_dominio
+
+=== Fuera de dominio (nodo Texto) ===
+Solo puedo ayudarte con derechos y deberes laborales en Costa Rica, como vacaciones, aguinaldo, horarios, despidos o seguros de la CCSS y el INS. ¿Tienes alguna duda sobre tu trabajo?
+
+=== Derivación · despido (nodo Texto) ===
+Lamento lo que estás pasando. Un despido puede darte derecho a ciertos pagos, y conviene revisarlo con alguien del MTSS.
+Qué puedes hacer ahora:
+- Guarda la carta o el mensaje de despido, tus comprobantes de pago y las conversaciones con tu jefatura.
+- Anota tu fecha de ingreso, la fecha del despido y tu salario de los últimos meses.
+- Lee con calma cualquier documento antes de firmarlo y pide una copia.
+Ayuda gratuita: MTSS, 800-TRABAJO (800-872-2256), o el chat de consultas laborales en mtss.go.cr.
+Si quieres, puedo hacerte un cálculo orientativo de lo que te podrían deber: elige «Hacer un cálculo».
+Esto es orientación general, no asesoría legal.
+
+=== Derivación · acoso u hostigamiento (nodo Texto) ===
+Lo que cuentas es serio y no es tu culpa. Nadie tiene derecho a acosarte ni a maltratarte en el trabajo.
+- Si estás en peligro inmediato, llama al 9-1-1.
+- Anota fechas, lugares, lo que pasó y quién lo vio; guarda mensajes o capturas.
+- Pide orientación gratuita al MTSS: 800-TRABAJO (800-872-2256) o el chat de consultas laborales en mtss.go.cr.
+Esto es orientación general, no asesoría legal.
+
+=== Derivación · accidente o enfermedad por el trabajo (nodo Texto) ===
+Lamento lo que pasó. Lo primero es tu salud.
+- Si es una emergencia, llama al 9-1-1.
+- Los accidentes y enfermedades por el trabajo se atienden con el Seguro de Riesgos del Trabajo del INS. Pide a tu empleador que haga el aviso del accidente al INS.
+- Línea del INS: 800-TELEINS (800-835-3467).
+- Para orientación sobre tus derechos: MTSS, 800-TRABAJO (800-872-2256).
+Esto es orientación general, no asesoría legal.
+
+=== Derivación · persona menor de edad (nodo Texto) ===
+Gracias por contarlo. Si tienes menos de 18 años, tu trabajo tiene protección especial.
+- Si tienes entre 15 y 17 años, la oficina del MTSS que atiende a adolescentes que trabajan (OATIA) puede orientarte: 2542-0078 o 800-TRABAJO (800-872-2256).
+- Si tienes menos de 15 años, la institución que te protege es el PANI.
+- Si estás en peligro, llama al 9-1-1.
+Esto es orientación general, no asesoría legal.
+
+=== Derivación · otro caso sensible (nodo Texto) ===
+Gracias por contarme. Tu situación merece que la revise una persona del Ministerio de Trabajo, que da orientación gratuita.
+- MTSS: 800-TRABAJO (800-872-2256) o el chat de consultas laborales en mtss.go.cr.
+- Antes de llamar, anota fechas, montos y lo que pasó, y guarda mensajes o documentos.
+Esto es orientación general, no asesoría legal.
+
+=== ¿Algo más? (nodo Botones, después de plantillas y fuera de dominio) ===
+Texto: ¿Te sirvió esta información?
+Botones (título | valor): Me sirvió | util · No me sirvió | no_util · Otra consulta | otra
+Variante después de la plantilla de despido: Hacer un cálculo | calculo · Otra consulta | otra · Eso es todo | fin
+
+=== Despedida (nodo Texto) ===
+Gracias por usar BreteBot. Si necesitas más ayuda, el MTSS atiende en el 800-TRABAJO (800-872-2256). ¡Éxitos en tu brete!

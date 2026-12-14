@@ -1,0 +1,13 @@
+texto,intencion,id_original,origen,prediccion
+¿me pueden pagar menos del mínimo si soy nuevo?,derecho,DER06,parafrasis_borrador_ia,deber
+donde veo el salario minimo de mi puesto,derecho,DER06,parafrasis_borrador_ia,fuera_dominio
+"me contrataron por servicios profesionales pero cumplo horario, tengo derechos?",derecho,DER10,borrador_ia,sensible
+"factura electronica y horario fijo, eso es relacion laboral?",derecho,DER10,parafrasis_borrador_ia,fuera_dominio
+si firmo contrato de servicios igual me toca aguinaldo?,derecho,DER10,parafrasis_borrador_ia,calculo
+puedo usar el celular en horas de trabajo?,deber,DEB12,borrador_ia,derecho
+como saco mi salario diario si gano 300 mil,calculo,CAL07,borrador_ia,fuera_dominio
+mi jefa me escribe cosas incomodas en la noche,sensible,SEN03,parafrasis_borrador_ia,fuera_dominio
+tengo miedo de ir al trabajo por un compañero violento,sensible,SEN14,parafrasis_borrador_ia,deber
+que banco da mejores intereses,fuera_dominio,FUE15,parafrasis_borrador_ia,deber
+dame consejos para una entrevista de trabajo,fuera_dominio,FUE18,borrador_ia,derecho
+que me pongo para una entrevista,fuera_dominio,FUE18,parafrasis_borrador_ia,sensible

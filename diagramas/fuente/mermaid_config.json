@@ -1,0 +1,26 @@
+{
+ "theme": "neutral",
+ "themeVariables": {
+  "fontFamily": "Inter, Arial, sans-serif",
+  "fontSize": "16px",
+  "actorBkg": "#e6effa",
+  "actorBorder": "#2f6fc4",
+  "noteBkgColor": "#f4f4f2",
+  "noteBorderColor": "#b9bfc7",
+  "noteTextColor": "#1f2328"
+ },
+ "sequence": {
+  "mirrorActors": false,
+  "actorMargin": 40,
+  "width": 120,
+  "height": 56,
+  "messageFontSize": 16,
+  "actorFontSize": 16,
+  "noteFontSize": 15,
+  "noteMargin": 8,
+  "boxMargin": 6,
+  "messageMargin": 30,
+  "useMaxWidth": false,
+  "wrap": true
+ }
+}
